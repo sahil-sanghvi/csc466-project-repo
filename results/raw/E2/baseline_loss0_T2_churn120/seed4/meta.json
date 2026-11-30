@@ -1,0 +1,88 @@
+{
+ "exp": "E2",
+ "system": "baseline",
+ "seed": 4,
+ "n": 10,
+ "k": 3,
+ "loss": 0,
+ "loc_interval": 2,
+ "msg_interval": 2,
+ "churn_on": 120.0,
+ "churn_off": 15,
+ "partition": 0,
+ "central_fault": 0,
+ "warmup": 15,
+ "measure": 45,
+ "drain": 20,
+ "fault_at": 5,
+ "out": "/home/claude/csc466-project-website/results/raw",
+ "slot": 0,
+ "config": "baseline_loss0_T2_churn120",
+ "run_start_ms": 1795726501185,
+ "drain_effective": 20,
+ "send_start_ms": 1795726516185,
+ "send_end_ms": 1795726561185,
+ "deadline_ms": 1795726581185,
+ "schedule": [
+  [
+   28.1419886902695,
+   "stop",
+   "peer6"
+  ],
+  [
+   36.96577900857388,
+   "start",
+   "peer6"
+  ],
+  [
+   55.86201773730888,
+   "stop",
+   "peer3"
+  ],
+  [
+   60,
+   "start",
+   "peer3"
+  ]
+ ],
+ "loss_method": "iptables statistic random drop on eth0 ingress (netem unavailable)",
+ "kernel": "6.18.44-fc-v880",
+ "image_id": "sha256:18605e9da4af4a31d1d4dafb38f69252e07fc191add82248cdfaaac729f2a10b",
+ "docker_stats_mid": [
+  "s1-peer9 4.83% 56.34MiB / 7.836GiB",
+  "s1-peer8 4.03% 64.32MiB / 7.836GiB",
+  "s1-peer7 2.70% 62.65MiB / 7.836GiB",
+  "s1-peer6 1.58% 56.3MiB / 7.836GiB",
+  "s1-peer5 3.17% 66.04MiB / 7.836GiB",
+  "s1-peer4 3.37% 57.21MiB / 7.836GiB",
+  "s1-peer3 2.66% 70.16MiB / 7.836GiB",
+  "s1-peer1 2.11% 64.45MiB / 7.836GiB",
+  "s1-peer0 3.19% 65.36MiB / 7.836GiB",
+  "s0-peer9 0.46% 27.39MiB / 7.836GiB",
+  "s0-peer8 0.34% 21.55MiB / 7.836GiB",
+  "s0-peer7 0.55% 26.12MiB / 7.836GiB",
+  "s0-peer6 0.25% 24.35MiB / 7.836GiB",
+  "s0-peer5 0.44% 29.22MiB / 7.836GiB",
+  "s0-peer4 0.31% 21.89MiB / 7.836GiB",
+  "s0-peer3 0.25% 24.25MiB / 7.836GiB",
+  "s0-peer2 1.20% 25.68MiB / 7.836GiB",
+  "s0-peer1 0.27% 30.11MiB / 7.836GiB",
+  "s0-peer0 0.79% 25.73MiB / 7.836GiB",
+  "s0-server 0.78% 19.42MiB / 7.836GiB",
+  "s2-peer9 1.31% 66.06MiB / 7.836GiB",
+  "s2-peer8 1.58% 63.82MiB / 7.836GiB",
+  "s2-peer7 1.28% 68.5MiB / 7.836GiB",
+  "s2-peer6 1.55% 66.95MiB / 7.836GiB",
+  "s2-peer5 1.74% 64.88MiB / 7.836GiB",
+  "s2-peer4 1.09% 66.64MiB / 7.836GiB",
+  "s2-peer3 2.16% 61.05MiB / 7.836GiB",
+  "s2-peer2 1.38% 68.37MiB / 7.836GiB",
+  "s2-peer1 1.47% 67.83MiB / 7.836GiB",
+  "s2-peer0 2.08% 62.26MiB / 7.836GiB"
+ ],
+ "loadavg_mid": [
+  2.75927734375,
+  3.56103515625,
+  4.3369140625
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "csc466-baseline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Client-server baseline: WebSocket relay server and clients with the same workload and log format",
+  "dependencies": {
+    "ws": "^8.23.0"
+  }
+}

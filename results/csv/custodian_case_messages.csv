@@ -1,0 +1,1411 @@
+config,seed,system,k,churn_on,id,src,to,sent_at,recipient_back_at,case,delay_after_return_ms,series
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer9-14,peer9,peer6,1795725781297,1795725794868,sender present,656.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer9-15,peer9,peer7,1795725782156,1795725784885,sender present,1883.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer9-16,peer9,peer6,1795725782999,1795725794868,sender present,657.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer9-17,peer9,peer0,1795725787723,1795725794868,sender present,654.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer6-4,peer6,peer2,1795725761851,1795725764816,sender present,454.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer7-17,peer7,peer0,1795725794863,1795725794868,sender present,659.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer2-19,peer2,peer6,1795725780222,1795725794868,sender present,655.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer2-23,peer2,peer3,1795725786716,1795725793466,sender present,346.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer2-25,peer2,peer0,1795725793981,1795725794868,sender present,656.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer2-26,peer2,peer0,1795725794089,1795725794868,sender present,658.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer1-17,peer1,peer0,1795725781416,1795725794868,sender present,653.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer1-19,peer1,peer3,1795725782954,1795725793466,sender present,345.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer1-20,peer1,peer7,1795725783708,1795725784885,sender present,1894.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer1-22,peer1,peer6,1795725784625,1795725794868,sender present,658.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer1-23,peer1,peer6,1795725790616,1795725794868,sender present,661.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer8-17,peer8,peer6,1795725777980,1795725794868,sender present,652.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer8-18,peer8,peer6,1795725778793,1795725794868,sender present,653.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer8-20,peer8,peer6,1795725789024,1795725794868,sender present,659.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer8-21,peer8,peer6,1795725794671,1795725794868,sender present,662.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer5-9,peer5,peer6,1795725776151,1795725794868,sender present,651.0,baseline
+baseline_loss0_T2_churn120,1,baseline,3,120.0,1-peer5-16,peer5,peer3,1795725792534,1795725793466,sender present,347.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer9-5,peer9,peer1,1795724720179,1795724733063,sender present,381.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer9-17,peer9,peer1,1795724731887,1795724733063,sender present,388.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer3-10,peer3,peer1,1795724724282,1795724733063,sender present,385.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer3-14,peer3,peer1,1795724731973,1795724733063,sender present,389.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer3-18,peer3,peer6,1795724746504,1795724750756,sender present,405.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer3-21,peer3,peer7,1795724753433,1795724755781,sender present,411.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer0-1,peer0,peer1,1795724715366,1795724733063,sender present,380.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer6-12,peer6,peer1,1795724755547,1795724756680,sender present,436.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer7-7,peer7,peer1,1795724728671,1795724733063,sender present,387.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer4-3,peer4,peer1,1795724722790,1795724733063,sender present,382.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer4-4,peer4,peer1,1795724726106,1795724733063,sender present,386.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer2-4,peer2,peer1,1795724723244,1795724733063,sender present,384.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer2-20,peer2,peer7,1795724754389,1795724755781,sender present,412.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer2-22,peer2,peer1,1795724755591,1795724756680,sender present,437.0,baseline
+baseline_loss0_T2_churn120,2,baseline,3,120.0,2-peer8-23,peer8,peer6,1795724750149,1795724750756,sender present,406.0,baseline
+baseline_loss0_T2_churn120,3,baseline,3,120.0,3-peer9-17,peer9,peer5,1795725664998,1795725668536,sender present,421.0,baseline
+baseline_loss0_T2_churn120,3,baseline,3,120.0,3-peer9-18,peer9,peer5,1795725666331,1795725668536,sender present,424.0,baseline
+baseline_loss0_T2_churn120,3,baseline,3,120.0,3-peer0-34,peer0,peer5,1795725667085,1795725668536,sender present,425.0,baseline
+baseline_loss0_T2_churn120,3,baseline,3,120.0,3-peer6-10,peer6,peer1,1795725642204,1795725644686,sender present,324.0,baseline
+baseline_loss0_T2_churn120,3,baseline,3,120.0,3-peer6-13,peer6,peer2,1795725648638,1795725650974,sender present,373.0,baseline
+baseline_loss0_T2_churn120,3,baseline,3,120.0,3-peer4-10,peer4,peer5,1795725661200,1795725668536,sender present,418.0,baseline
+baseline_loss0_T2_churn120,3,baseline,3,120.0,3-peer4-16,peer4,peer5,1795725666002,1795725668536,sender present,422.0,baseline
+baseline_loss0_T2_churn120,3,baseline,3,120.0,3-peer8-10,peer8,peer1,1795725643859,1795725644686,sender present,325.0,baseline
+baseline_loss0_T2_churn120,3,baseline,3,120.0,3-peer8-14,peer8,peer2,1795725649759,1795725650974,sender present,375.0,baseline
+baseline_loss0_T2_churn120,3,baseline,3,120.0,3-peer8-19,peer8,peer5,1795725655474,1795725668536,sender present,416.0,baseline
+baseline_loss0_T2_churn120,3,baseline,3,120.0,3-peer8-25,peer8,peer5,1795725663960,1795725668536,sender present,420.0,baseline
+baseline_loss0_T2_churn120,4,baseline,3,120.0,4-peer9-27,peer9,peer3,1795726559140,1795726561185,sender present,882.0,baseline
+baseline_loss0_T2_churn120,4,baseline,3,120.0,4-peer3-5,peer3,peer6,1795726531528,1795726538150,sender present,352.0,baseline
+baseline_loss0_T2_churn120,4,baseline,3,120.0,4-peer3-6,peer3,peer6,1795726532842,1795726538150,sender present,354.0,baseline
+baseline_loss0_T2_churn120,4,baseline,3,120.0,4-peer4-8,peer4,peer6,1795726533996,1795726538150,sender present,355.0,baseline
+baseline_loss0_T2_churn120,4,baseline,3,120.0,4-peer4-9,peer4,peer6,1795726534524,1795726538150,sender present,358.0,baseline
+baseline_loss0_T2_churn120,4,baseline,3,120.0,4-peer1-7,peer1,peer6,1795726530204,1795726538150,sender present,351.0,baseline
+baseline_loss0_T2_churn120,4,baseline,3,120.0,4-peer1-8,peer1,peer6,1795726531585,1795726538150,sender present,353.0,baseline
+baseline_loss0_T2_churn120,4,baseline,3,120.0,4-peer8-10,peer8,peer6,1795726534353,1795726538150,sender present,356.0,baseline
+baseline_loss0_T2_churn120,5,baseline,3,120.0,5-peer9-0,peer9,peer6,1795727428562,1795727441559,sender present,371.0,baseline
+baseline_loss0_T2_churn120,5,baseline,3,120.0,5-peer9-3,peer9,peer6,1795727432538,1795727441559,sender present,375.0,baseline
+baseline_loss0_T2_churn120,5,baseline,3,120.0,5-peer0-7,peer0,peer6,1795727438146,1795727441559,sender present,378.0,baseline
+baseline_loss0_T2_churn120,5,baseline,3,120.0,5-peer0-10,peer0,peer6,1795727441351,1795727441559,sender present,379.0,baseline
+baseline_loss0_T2_churn120,5,baseline,3,120.0,5-peer2-1,peer2,peer6,1795727428387,1795727441559,sender present,370.0,baseline
+baseline_loss0_T2_churn120,5,baseline,3,120.0,5-peer8-0,peer8,peer6,1795727427437,1795727441559,sender present,368.0,baseline
+baseline_loss0_T2_churn120,5,baseline,3,120.0,5-peer8-3,peer8,peer6,1795727432317,1795727441559,sender present,372.0,baseline
+baseline_loss0_T2_churn120,5,baseline,3,120.0,5-peer8-4,peer8,peer6,1795727435490,1795727441559,sender present,376.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer9-7,peer9,peer6,1795725854108,1795725856011,sender present,368.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer9-12,peer9,peer8,1795725864083,1795725868740,sender present,620.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer9-14,peer9,peer6,1795725870114,1795725883721,sender present,1290.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer3-8,peer3,peer4,1795725864581,1795725871745,sender present,1118.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer3-9,peer3,peer4,1795725864945,1795725871745,sender present,1122.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer3-10,peer3,peer8,1795725865707,1795725868740,sender present,622.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer3-12,peer3,peer1,1795725875465,1795725878319,sender present,447.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer6-3,peer6,peer3,1795725849529,1795725861166,sender present,479.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer6-5,peer6,peer8,1795725851570,1795725868740,sender away,613.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer6-13,peer6,peer0,1795725863503,1795725883716,sender away,1244.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer7-8,peer7,peer4,1795725853343,1795725871745,sender away,1084.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer7-10,peer7,peer4,1795725855074,1795725871745,sender away,1106.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer7-16,peer7,peer9,1795725882529,1795725883721,sender present,1159.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer7-17,peer7,peer0,1795725883712,1795725883716,sender present,1264.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-4,peer2,peer0,1795725847134,1795725883716,sender present,1225.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-5,peer2,peer4,1795725850708,1795725871745,sender present,1050.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-7,peer2,peer4,1795725851485,1795725871745,sender present,1067.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-8,peer2,peer0,1795725851938,1795725883716,sender present,1228.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-9,peer2,peer0,1795725852928,1795725883716,sender present,1239.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-10,peer2,peer8,1795725853804,1795725868740,sender present,615.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-12,peer2,peer4,1795725857498,1795725871745,sender present,1107.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-14,peer2,peer3,1795725859251,1795725861166,sender present,482.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-15,peer2,peer4,1795725863611,1795725871745,sender present,1108.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-17,peer2,peer8,1795725865739,1795725868740,sender present,631.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-19,peer2,peer6,1795725869054,1795725883721,sender present,1289.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-25,peer2,peer0,1795725882828,1795725883716,sender present,1256.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer2-26,peer2,peer0,1795725882935,1795725883716,sender present,1257.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer1-4,peer1,peer4,1795725845461,1795725871745,sender present,1036.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer1-12,peer1,peer0,1795725859850,1795725883716,sender present,1241.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer1-13,peer1,peer8,1795725861128,1795725868740,sender present,617.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer1-15,peer1,peer8,1795725863931,1795725868740,sender present,618.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer1-16,peer1,peer4,1795725867409,1795725871745,sender present,1127.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer1-17,peer1,peer0,1795725870249,1795725883716,sender present,1249.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer1-18,peer1,peer4,1795725871676,1795725871745,sender present,1202.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer1-20,peer1,peer7,1795725872536,1795725874858,sender present,1225.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer1-21,peer1,peer9,1795725872558,1795725883721,sender present,1155.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer1-22,peer1,peer6,1795725873471,1795725883721,sender present,1292.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer1-23,peer1,peer6,1795725879458,1795725883721,sender present,1295.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer8-4,peer8,peer3,1795725847497,1795725861166,sender away,478.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer8-6,peer8,peer0,1795725850083,1795725883716,sender present,1227.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer8-20,peer8,peer6,1795725877869,1795725883721,sender present,1293.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer8-21,peer8,peer6,1795725883517,1795725883721,sender present,1296.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer5-6,peer5,peer3,1795725857708,1795725861166,sender present,481.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer5-8,peer5,peer4,1795725863961,1795725871745,sender present,1109.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer5-11,peer5,peer0,1795725867551,1795725883716,sender present,1248.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer5-13,peer5,peer4,1795725869317,1795725871745,sender present,1153.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer5-15,peer5,peer9,1795725878991,1795725883721,sender present,1156.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer5-16,peer5,peer3,1795725881384,1795725883716,sender present,1150.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer5-17,peer5,peer9,1795725881570,1795725883721,sender present,1158.0,baseline
+baseline_loss0_T2_churn30,1,baseline,3,30.0,1-peer5-19,peer5,peer3,1795725883134,1795725883716,sender present,1154.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer9-5,peer9,peer1,1795724835050,1795724846878,sender away,1329.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer9-9,peer9,peer4,1795724839297,1795724840961,sender away,657.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer9-22,peer9,peer5,1795724858062,1795724871551,sender present,2288.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer9-26,peer9,peer5,1795724865817,1795724871551,sender present,2301.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer3-9,peer3,peer7,1795724838027,1795724871558,sender present,2106.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer3-10,peer3,peer1,1795724839153,1795724846878,sender present,1340.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer3-14,peer3,peer1,1795724846840,1795724846878,sender present,1356.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer0-1,peer0,peer1,1795724830237,1795724846878,sender present,1315.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer0-7,peer0,peer4,1795724837880,1795724840961,sender present,654.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer0-10,peer0,peer9,1795724844332,1795724852583,sender present,395.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer0-12,peer0,peer9,1795724851413,1795724852583,sender present,400.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer0-14,peer0,peer1,1795724857615,1795724871550,sender present,2241.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer0-17,peer0,peer3,1795724866487,1795724871550,sender present,2378.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer6-3,peer6,peer4,1795724838423,1795724840961,sender present,656.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer6-5,peer6,peer7,1795724848265,1795724871558,sender present,2108.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer6-6,peer6,peer9,1795724848566,1795724852583,sender present,399.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer6-7,peer6,peer7,1795724850796,1795724871558,sender present,2126.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer6-9,peer6,peer5,1795724862781,1795724871551,sender present,2300.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer6-12,peer6,peer1,1795724870417,1795724871550,sender present,2274.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer4-6,peer4,peer7,1795724847396,1795724871558,sender present,2107.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer4-13,peer4,peer3,1795724862170,1795724871550,sender present,2365.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer4-14,peer4,peer8,1795724862862,1795724862899,sender present,303.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-2,peer2,peer8,1795724835606,1795724843564,sender present,301.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-3,peer2,peer7,1795724835708,1795724871558,sender present,2105.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-4,peer2,peer1,1795724838113,1795724846878,sender present,1330.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-6,peer2,peer9,1795724846410,1795724852583,sender present,397.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-9,peer2,peer7,1795724852074,1795724871558,sender present,2136.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-10,peer2,peer1,1795724855965,1795724871550,sender present,2222.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-11,peer2,peer5,1795724856687,1795724871551,sender present,2247.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-12,peer2,peer1,1795724857866,1795724871550,sender present,2243.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-15,peer2,peer7,1795724861091,1795724871558,sender present,2139.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-16,peer2,peer3,1795724861775,1795724871550,sender present,2363.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-17,peer2,peer1,1795724863838,1795724871550,sender present,2273.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-20,peer2,peer7,1795724869265,1795724871558,sender present,2146.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-22,peer2,peer1,1795724870464,1795724871550,sender present,2275.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer2-23,peer2,peer3,1795724870917,1795724871550,sender present,2392.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer8-1,peer8,peer1,1795724827857,1795724846878,sender present,1300.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer8-9,peer8,peer9,1795724845011,1795724852583,sender present,396.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer8-11,peer8,peer7,1795724848402,1795724871558,sender present,2121.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer8-14,peer8,peer5,1795724854649,1795724871551,sender present,2246.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer8-24,peer8,peer3,1795724866437,1795724871550,sender present,2372.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer8-28,peer8,peer3,1795724870516,1795724871550,sender present,2383.0,baseline
+baseline_loss0_T2_churn30,2,baseline,3,30.0,2-peer5-0,peer5,peer1,1795724827603,1795724846878,sender present,1299.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer9-15,peer9,peer4,1795725774973,1795725785470,sender away,1862.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer0-5,peer0,peer2,1795725748060,1795725749578,sender present,342.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer0-19,peer0,peer3,1795725762200,1795725785469,sender present,1811.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer0-36,peer0,peer7,1795725785401,1795725785475,sender present,2096.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer6-15,peer6,peer3,1795725771989,1795725785469,sender present,1858.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer6-17,peer6,peer3,1795725774019,1795725785469,sender present,1874.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer6-19,peer6,peer4,1795725774731,1795725785470,sender present,1846.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer6-21,peer6,peer4,1795725777123,1795725785470,sender present,1863.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer7-7,peer7,peer3,1795725752295,1795725785469,sender away,1753.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer7-11,peer7,peer3,1795725760650,1795725785469,sender away,1802.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer7-17,peer7,peer3,1795725776848,1795725785469,sender away,1920.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer7-20,peer7,peer6,1795725778701,1795725780411,sender away,2082.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer4-3,peer4,peer3,1795725752050,1795725785469,sender away,1742.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer2-4,peer2,peer3,1795725757817,1795725785469,sender present,1793.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer2-9,peer2,peer3,1795725769185,1795725785469,sender present,1825.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer2-11,peer2,peer3,1795725774391,1795725785469,sender present,1901.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer1-15,peer1,peer3,1795725759589,1795725785469,sender present,1798.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer1-19,peer1,peer7,1795725768689,1795725772765,sender present,277.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer1-25,peer1,peer7,1795725780864,1795725785475,sender present,2090.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer1-26,peer1,peer4,1795725782768,1795725785470,sender present,1864.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer1-28,peer1,peer7,1795725784594,1795725785475,sender present,2094.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer8-6,peer8,peer2,1795725749209,1795725749578,sender present,343.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer8-12,peer8,peer3,1795725765451,1795725785469,sender present,1821.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer8-16,peer8,peer3,1795725769641,1795725785469,sender present,1829.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer8-17,peer8,peer4,1795725771793,1795725785470,sender present,1799.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer8-18,peer8,peer7,1795725771934,1795725772765,sender present,280.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer5-7,peer5,peer3,1795725763160,1795725785469,sender present,1817.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer5-9,peer5,peer7,1795725771559,1795725772765,sender present,278.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer5-10,peer5,peer7,1795725772429,1795725772765,sender present,281.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer5-12,peer5,peer7,1795725780795,1795725785475,sender present,2086.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer5-14,peer5,peer4,1795725785073,1795725785470,sender present,1875.0,baseline
+baseline_loss0_T2_churn30,3,baseline,3,30.0,3-peer5-15,peer5,peer2,1795725785075,1795725785469,sender present,2002.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer9-7,peer9,peer4,1795726663810,1795726668989,sender present,535.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer9-8,peer9,peer4,1795726668868,1795726668989,sender present,540.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer9-11,peer9,peer2,1795726679534,1795726681049,sender present,464.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer9-12,peer9,peer3,1795726680107,1795726680871,sender present,526.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer9-18,peer9,peer8,1795726686548,1795726693526,sender present,551.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer9-21,peer9,peer8,1795726689013,1795726693526,sender present,553.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer9-22,peer9,peer6,1795726690718,1795726693855,sender present,899.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer9-25,peer9,peer5,1795726693747,1795726699605,sender present,1298.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer9-27,peer9,peer3,1795726697804,1795726699849,sender present,1195.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer3-2,peer3,peer2,1795726661884,1795726666958,sender away,403.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer3-12,peer3,peer4,1795726693723,1795726699849,sender present,1250.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer3-14,peer3,peer5,1795726696965,1795726699605,sender away,1300.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer0-3,peer0,peer5,1795726661774,1795726678214,sender present,1363.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer0-6,peer0,peer2,1795726664683,1795726666958,sender present,407.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer0-9,peer0,peer6,1795726677444,1795726693855,sender present,888.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer0-15,peer0,peer5,1795726690416,1795726699605,sender present,1292.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer0-19,peer0,peer1,1795726694920,1795726696469,sender present,757.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer0-20,peer0,peer7,1795726697059,1795726699855,sender present,1226.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer6-2,peer6,peer2,1795726662212,1795726666958,sender present,404.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer6-19,peer6,peer1,1795726696282,1795726696469,sender present,762.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer6-22,peer6,peer5,1795726698878,1795726699605,sender present,1307.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer7-5,peer7,peer5,1795726662528,1795726678214,sender present,1364.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer7-7,peer7,peer5,1795726664052,1795726678214,sender present,1367.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer7-9,peer7,peer2,1795726665404,1795726666958,sender present,409.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer7-10,peer7,peer4,1795726666474,1795726668989,sender present,537.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer7-12,peer7,peer1,1795726672832,1795726675775,sender present,2259.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer7-15,peer7,peer6,1795726680591,1795726693855,sender present,890.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer7-17,peer7,peer0,1795726682894,1795726685045,sender present,354.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer7-19,peer7,peer4,1795726687471,1795726699849,sender away,1247.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer7-21,peer7,peer6,1795726688106,1795726693855,sender present,897.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer7-24,peer7,peer4,1795726696769,1795726699849,sender away,1252.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer4-8,peer4,peer6,1795726672664,1795726693855,sender away,867.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer4-9,peer4,peer6,1795726673199,1795726693855,sender away,874.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer4-10,peer4,peer3,1795726673296,1795726680871,sender present,525.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer2-17,peer2,peer0,1795726683705,1795726685045,sender present,355.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer2-19,peer2,peer4,1795726690097,1795726699849,sender present,1249.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer2-20,peer2,peer8,1795726691834,1795726693526,sender present,554.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer2-22,peer2,peer1,1795726694561,1795726696469,sender present,754.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer1-4,peer1,peer2,1795726664593,1795726666958,sender away,406.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer1-12,peer1,peer3,1795726680112,1795726680871,sender present,532.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer1-13,peer1,peer3,1795726680607,1795726680871,sender present,533.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer1-19,peer1,peer7,1795726699530,1795726699855,sender present,1228.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer8-6,peer8,peer1,1795726666142,1795726675775,sender present,2238.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer8-7,peer8,peer4,1795726667435,1795726668989,sender present,538.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer8-10,peer8,peer6,1795726673018,1795726693855,sender present,873.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer8-11,peer8,peer2,1795726677588,1795726681049,sender present,463.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer8-12,peer8,peer6,1795726678461,1795726693855,sender present,889.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer8-23,peer8,peer1,1795726696053,1795726696469,sender present,759.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer8-24,peer8,peer5,1795726697426,1795726699605,sender present,1301.0,baseline
+baseline_loss0_T2_churn30,4,baseline,3,30.0,4-peer5-16,peer5,peer6,1795726686235,1795726693855,sender away,891.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer9-5,peer9,peer4,1795727579721,1795727584023,sender present,2010.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer9-16,peer9,peer8,1795727595538,1795727606544,sender present,421.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer9-18,peer9,peer8,1795727601538,1795727606544,sender present,433.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer3-5,peer3,peer4,1795727579634,1795727584023,sender present,1975.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer3-9,peer3,peer8,1795727583604,1795727606544,sender present,403.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer3-11,peer3,peer8,1795727595963,1795727606544,sender present,422.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer3-12,peer3,peer5,1795727600096,1795727605593,sender present,337.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer3-14,peer3,peer9,1795727612955,1795727614219,sender present,1425.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer0-2,peer0,peer4,1795727574085,1795727584023,sender away,1962.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer6-1,peer6,peer0,1795727582020,1795727614219,sender present,1554.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer6-2,peer6,peer8,1795727585370,1795727606544,sender present,404.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer6-3,peer6,peer9,1795727586493,1795727587150,sender present,591.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer6-8,peer6,peer8,1795727593938,1795727606544,sender present,419.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer6-11,peer6,peer4,1795727600656,1795727612224,sender present,345.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer6-12,peer6,peer8,1795727601508,1795727606544,sender present,428.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer6-16,peer6,peer4,1795727607691,1795727612224,sender present,349.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer7-16,peer7,peer5,1795727598972,1795727605593,sender present,336.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer7-17,peer7,peer0,1795727599960,1795727614219,sender present,1561.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer7-20,peer7,peer4,1795727605950,1795727612224,sender present,347.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer7-25,peer7,peer4,1795727610228,1795727612224,sender present,351.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer7-27,peer7,peer0,1795727613960,1795727614219,sender present,1565.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer4-11,peer4,peer0,1795727591531,1795727614219,sender present,1557.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer2-7,peer2,peer8,1795727589423,1795727606544,sender present,407.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer2-8,peer2,peer0,1795727590876,1795727614219,sender present,1555.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer2-12,peer2,peer5,1795727602122,1795727605593,sender present,339.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer2-13,peer2,peer4,1795727602267,1795727612224,sender present,346.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer2-14,peer2,peer0,1795727603565,1795727614219,sender present,1562.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer2-17,peer2,peer4,1795727608486,1795727612224,sender present,350.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer2-21,peer2,peer9,1795727610406,1795727614219,sender present,1422.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer1-7,peer1,peer4,1795727578642,1795727584023,sender present,1963.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer1-10,peer1,peer9,1795727586447,1795727587150,sender present,590.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer1-13,peer1,peer8,1795727589453,1795727606544,sender present,408.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer1-18,peer1,peer0,1795727597507,1795727614219,sender present,1558.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer1-19,peer1,peer0,1795727597927,1795727614219,sender present,1560.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer8-5,peer8,peer4,1795727578861,1795727584023,sender away,1974.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer8-17,peer8,peer4,1795727610319,1795727612224,sender present,352.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer8-18,peer8,peer9,1795727612797,1795727614219,sender present,1424.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer5-0,peer5,peer4,1795727570432,1795727584023,sender present,1960.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer5-6,peer5,peer8,1795727587969,1795727606544,sender present,406.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer5-8,peer5,peer8,1795727589901,1795727606544,sender present,409.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer5-11,peer5,peer8,1795727590946,1795727606544,sender present,410.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer5-12,peer5,peer8,1795727591911,1795727606544,sender present,415.0,baseline
+baseline_loss0_T2_churn30,5,baseline,3,30.0,5-peer5-28,peer5,peer0,1795727611396,1795727614219,sender present,1564.0,baseline
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer9-14,peer9,peer6,1795728822386,1795728835987,sender present,3527.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer9-15,peer9,peer7,1795728823220,1795728826004,sender present,1968.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer9-16,peer9,peer6,1795728824118,1795728835987,sender present,3624.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer9-17,peer9,peer0,1795728828825,1795728835987,sender present,3201.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer6-4,peer6,peer2,1795728802944,1795728805935,sender present,1243.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer7-13,peer7,peer6,1795728826956,1795728835987,sender present,4707.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer7-14,peer7,peer6,1795728827092,1795728835987,sender present,4731.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer7-17,peer7,peer0,1795728835981,1795728835987,sender present,4701.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer2-19,peer2,peer6,1795728821327,1795728835987,sender present,4691.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer2-23,peer2,peer3,1795728827829,1795728834585,sender present,955.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer2-25,peer2,peer0,1795728835100,1795728835987,sender present,4683.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer2-26,peer2,peer0,1795728835209,1795728835987,sender present,4703.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer1-17,peer1,peer0,1795728822517,1795728835987,sender present,3671.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer1-19,peer1,peer3,1795728824074,1795728834585,sender present,766.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer1-20,peer1,peer7,1795728824808,1795728826004,sender present,1573.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer1-22,peer1,peer6,1795728825743,1795728835987,sender present,3574.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer1-23,peer1,peer6,1795728831734,1795728835987,sender present,3663.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer8-17,peer8,peer6,1795728819099,1795728835987,sender present,3830.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer8-18,peer8,peer6,1795728819911,1795728835987,sender present,3849.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer8-20,peer8,peer6,1795728830140,1795728835987,sender present,3853.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer8-21,peer8,peer6,1795728835789,1795728835987,sender present,3862.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer5-9,peer5,peer6,1795728817269,1795728835987,sender present,3457.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,1,p2p,0,120.0,1-peer5-16,peer5,peer3,1795728833654,1795728834585,sender present,880.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer9-5,peer9,peer1,1795724567648,1795724580533,sender present,2504.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer9-17,peer9,peer1,1795724579353,1795724580533,sender present,2523.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer3-10,peer3,peer1,1795724571752,1795724580533,sender present,1203.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer3-14,peer3,peer1,1795724579439,1795724580533,sender present,1322.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer3-18,peer3,peer6,1795724593974,1795724598226,sender present,1475.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer3-21,peer3,peer7,1795724600904,1795724603251,sender present,2469.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer0-1,peer0,peer1,1795724562836,1795724580533,sender present,688.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer6-12,peer6,peer1,1795724603024,1795724604150,sender present,2724.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer7-7,peer7,peer1,1795724576140,1795724580533,sender present,2454.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer4-3,peer4,peer1,1795724570261,1795724580533,sender present,736.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer4-4,peer4,peer1,1795724573575,1795724580533,sender present,773.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer2-4,peer2,peer1,1795724570726,1795724580533,sender present,786.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer2-20,peer2,peer7,1795724601863,1795724603251,sender present,2315.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer2-22,peer2,peer1,1795724603063,1795724604150,sender present,2074.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,2,p2p,0,120.0,2-peer8-23,peer8,peer6,1795724597617,1795724598226,sender present,1012.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,3,p2p,0,120.0,3-peer9-17,peer9,peer5,1795725515169,1795725518700,sender present,5256.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,3,p2p,0,120.0,3-peer9-18,peer9,peer5,1795725516498,1795725518700,sender present,5270.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,3,p2p,0,120.0,3-peer0-34,peer0,peer5,1795725517249,1795725518700,sender present,3598.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,3,p2p,0,120.0,3-peer6-10,peer6,peer1,1795725492368,1795725494850,sender present,718.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,3,p2p,0,120.0,3-peer6-13,peer6,peer2,1795725498802,1795725501138,sender present,736.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,3,p2p,0,120.0,3-peer4-10,peer4,peer5,1795725511364,1795725518700,sender present,3940.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,3,p2p,0,120.0,3-peer4-16,peer4,peer5,1795725516169,1795725518700,sender present,3959.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,3,p2p,0,120.0,3-peer8-10,peer8,peer1,1795725494023,1795725494850,sender present,890.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,3,p2p,0,120.0,3-peer8-14,peer8,peer2,1795725499925,1795725501138,sender present,2592.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,3,p2p,0,120.0,3-peer8-19,peer8,peer5,1795725505638,1795725518700,sender present,3696.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,3,p2p,0,120.0,3-peer8-25,peer8,peer5,1795725514124,1795725518700,sender present,3725.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,4,p2p,0,120.0,4-peer9-27,peer9,peer3,1795726431016,1795726433058,sender present,2934.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,4,p2p,0,120.0,4-peer3-5,peer3,peer6,1795726403403,1795726410023,sender present,813.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,4,p2p,0,120.0,4-peer3-6,peer3,peer6,1795726404723,1795726410023,sender present,856.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,4,p2p,0,120.0,4-peer4-8,peer4,peer6,1795726405871,1795726410023,sender present,774.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,4,p2p,0,120.0,4-peer4-9,peer4,peer6,1795726406404,1795726410023,sender present,795.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,4,p2p,0,120.0,4-peer1-7,peer1,peer6,1795726402080,1795726410023,sender present,1671.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,4,p2p,0,120.0,4-peer1-8,peer1,peer6,1795726403459,1795726410023,sender present,1676.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,4,p2p,0,120.0,4-peer8-10,peer8,peer6,1795726406229,1795726410023,sender present,858.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,5,p2p,0,120.0,5-peer9-0,peer9,peer6,1795727304474,1795727317471,sender present,6597.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,5,p2p,0,120.0,5-peer9-3,peer9,peer6,1795727308454,1795727317471,sender present,6821.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,5,p2p,0,120.0,5-peer0-7,peer0,peer6,1795727314095,1795727317471,sender present,5901.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,5,p2p,0,120.0,5-peer0-10,peer0,peer6,1795727317265,1795727317471,sender present,6337.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,5,p2p,0,120.0,5-peer2-1,peer2,peer6,1795727304304,1795727317471,sender present,6642.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,5,p2p,0,120.0,5-peer8-0,peer8,peer6,1795727303353,1795727317471,sender present,6845.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,5,p2p,0,120.0,5-peer8-3,peer8,peer6,1795727308234,1795727317471,sender present,7381.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn120,5,p2p,0,120.0,5-peer8-4,peer8,peer6,1795727311407,1795727317471,sender present,7974.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer9-7,peer9,peer6,1795728806482,1795728808387,sender present,2139.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer9-12,peer9,peer8,1795728816459,1795728821115,sender present,614.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer9-14,peer9,peer6,1795728822489,1795728836092,sender away,4860.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer3-8,peer3,peer4,1795728816956,1795728824119,sender present,568.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer3-9,peer3,peer4,1795728817320,1795728824119,sender present,600.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer3-10,peer3,peer8,1795728818081,1795728821115,sender present,1308.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer3-12,peer3,peer1,1795728827832,1795728830694,sender present,855.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer6-3,peer6,peer3,1795728801901,1795728813541,sender present,1567.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer6-5,peer6,peer8,1795728803944,1795728821115,sender away,18641.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer6-13,peer6,peer0,1795728815888,1795728836090,sender away,5164.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer7-8,peer7,peer4,1795728805717,1795728824119,sender away,7741.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer7-10,peer7,peer4,1795728807444,1795728824119,sender away,7754.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer7-16,peer7,peer9,1795728834904,1795728836103,sender present,3080.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer7-17,peer7,peer0,1795728836086,1795728836090,sender present,3840.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-4,peer2,peer0,1795728799508,1795728836090,sender present,3730.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-5,peer2,peer4,1795728803083,1795728824119,sender present,1188.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-7,peer2,peer4,1795728803858,1795728824119,sender present,1197.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-8,peer2,peer0,1795728804312,1795728836090,sender present,3766.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-9,peer2,peer0,1795728805302,1795728836090,sender present,3791.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-10,peer2,peer8,1795728806183,1795728821115,sender present,1624.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-12,peer2,peer4,1795728809872,1795728824119,sender present,1202.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-14,peer2,peer3,1795728811625,1795728813541,sender present,1764.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-15,peer2,peer4,1795728815986,1795728824119,sender present,1206.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-17,peer2,peer8,1795728818113,1795728821115,sender present,1648.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-19,peer2,peer6,1795728821428,1795728836092,sender present,3481.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-25,peer2,peer0,1795728835203,1795728836090,sender present,3818.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer2-26,peer2,peer0,1795728835310,1795728836090,sender present,3856.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer1-4,peer1,peer4,1795728797835,1795728824119,sender present,1877.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer1-12,peer1,peer0,1795728812225,1795728836090,sender present,3800.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer1-13,peer1,peer8,1795728813508,1795728821115,sender present,905.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer1-15,peer1,peer8,1795728816306,1795728821115,sender present,931.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer1-16,peer1,peer4,1795728819778,1795728824119,sender present,1885.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer1-17,peer1,peer0,1795728822626,1795728836090,sender present,3851.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer1-18,peer1,peer4,1795728824025,1795728824119,sender present,1891.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer1-20,peer1,peer7,1795728824911,1795728827233,sender present,5436.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer1-21,peer1,peer9,1795728824934,1795728836103,sender present,3253.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer1-22,peer1,peer6,1795728825846,1795728836092,sender present,3661.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer1-23,peer1,peer6,1795728831832,1795728836092,sender present,3703.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer8-4,peer8,peer3,1795728799876,1795728813541,sender away,8891.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer8-6,peer8,peer0,1795728802455,1795728836090,sender present,3794.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer8-20,peer8,peer6,1795728830245,1795728836092,sender present,3654.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer8-21,peer8,peer6,1795728835901,1795728836092,sender present,3693.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer5-6,peer5,peer3,1795728810083,1795728813541,sender present,1899.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer5-8,peer5,peer4,1795728816337,1795728824119,sender present,1313.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer5-11,peer5,peer0,1795728819926,1795728836090,sender present,3625.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer5-13,peer5,peer4,1795728821690,1795728824119,sender present,1322.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer5-15,peer5,peer9,1795728831366,1795728836103,sender present,3372.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer5-16,peer5,peer3,1795728833756,1795728836090,sender present,2887.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer5-17,peer5,peer9,1795728833945,1795728836103,sender present,3421.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,1,p2p,0,30.0,1-peer5-19,peer5,peer3,1795728835511,1795728836090,sender present,2925.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer9-5,peer9,peer1,1795724743295,1795724755124,sender away,31116.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer9-9,peer9,peer4,1795724747543,1795724749207,sender away,13663.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer9-22,peer9,peer5,1795724766310,1795724779799,sender present,6401.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer9-26,peer9,peer5,1795724774066,1795724779799,sender present,6518.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer3-9,peer3,peer7,1795724746273,1795724779799,sender present,6711.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer3-10,peer3,peer1,1795724747399,1795724755124,sender present,794.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer3-14,peer3,peer1,1795724755084,1795724755124,sender present,819.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer0-1,peer0,peer1,1795724738483,1795724755124,sender present,767.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer0-7,peer0,peer4,1795724746126,1795724749207,sender present,821.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer0-10,peer0,peer9,1795724752588,1795724760829,sender present,621.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer0-12,peer0,peer9,1795724759653,1795724760829,sender present,660.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer0-14,peer0,peer1,1795724765860,1795724779796,sender present,5725.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer0-17,peer0,peer3,1795724774733,1795724779796,sender present,5116.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer6-3,peer6,peer4,1795724746668,1795724749207,sender present,2792.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer6-5,peer6,peer7,1795724756511,1795724779799,sender present,6381.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer6-6,peer6,peer9,1795724756817,1795724760829,sender present,1145.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer6-7,peer6,peer7,1795724759041,1795724779799,sender present,6416.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer6-9,peer6,peer5,1795724771027,1795724779799,sender present,6680.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer6-12,peer6,peer1,1795724778665,1795724779796,sender present,6545.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer4-6,peer4,peer7,1795724755642,1795724779799,sender present,5483.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer4-13,peer4,peer3,1795724770416,1795724779796,sender present,6366.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer4-14,peer4,peer8,1795724771109,1795724771145,sender present,863.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-2,peer2,peer8,1795724743853,1795724751810,sender present,2347.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-3,peer2,peer7,1795724743955,1795724779799,sender present,5215.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-4,peer2,peer1,1795724746363,1795724755124,sender present,1057.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-6,peer2,peer9,1795724754521,1795724760829,sender present,1345.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-9,peer2,peer7,1795724760319,1795724779799,sender present,5279.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-10,peer2,peer1,1795724764211,1795724779796,sender present,6429.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-11,peer2,peer5,1795724764929,1795724779799,sender present,5677.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-12,peer2,peer1,1795724766112,1795724779796,sender present,6472.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-15,peer2,peer7,1795724769333,1795724779799,sender present,5486.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-16,peer2,peer3,1795724770020,1795724779796,sender present,6498.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-17,peer2,peer1,1795724772083,1795724779796,sender present,6592.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-20,peer2,peer7,1795724777505,1795724779799,sender present,5580.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-22,peer2,peer1,1795724778708,1795724779796,sender present,6682.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer2-23,peer2,peer3,1795724779176,1795724779796,sender present,6546.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer8-1,peer8,peer1,1795724736103,1795724755124,sender present,836.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer8-9,peer8,peer9,1795724753257,1795724760829,sender present,663.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer8-11,peer8,peer7,1795724756648,1795724779799,sender present,6058.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer8-14,peer8,peer5,1795724762895,1795724779799,sender present,6433.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer8-24,peer8,peer3,1795724774684,1795724779796,sender present,5417.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer8-28,peer8,peer3,1795724778761,1795724779796,sender present,5541.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,2,p2p,0,30.0,2-peer5-0,peer5,peer1,1795724735849,1795724755124,sender present,1015.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer9-15,peer9,peer4,1795725661292,1795725671786,sender away,2924.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer0-5,peer0,peer2,1795725634375,1795725635895,sender present,910.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer0-19,peer0,peer3,1795725648514,1795725671786,sender present,2564.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer0-36,peer0,peer7,1795725671680,1795725671787,sender present,2308.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer6-15,peer6,peer3,1795725658304,1795725671786,sender present,3607.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer6-17,peer6,peer3,1795725660335,1795725671786,sender present,3640.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer6-19,peer6,peer4,1795725661051,1795725671786,sender present,3593.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer6-21,peer6,peer4,1795725663441,1795725671786,sender present,3637.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer7-7,peer7,peer3,1795725638612,1795725671786,sender away,2675.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer7-11,peer7,peer3,1795725646967,1795725671786,sender away,2821.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer7-17,peer7,peer3,1795725663165,1795725671786,sender away,2927.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer7-20,peer7,peer6,1795725665016,1795725666728,sender away,7522.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer4-3,peer4,peer3,1795725638363,1795725671786,sender present,2936.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer2-4,peer2,peer3,1795725644129,1795725671786,sender present,2886.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer2-9,peer2,peer3,1795725655503,1795725671786,sender present,2979.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer2-11,peer2,peer3,1795725660708,1795725671786,sender present,2993.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer1-15,peer1,peer3,1795725645905,1795725671786,sender present,3305.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer1-19,peer1,peer7,1795725655006,1795725659082,sender present,1105.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer1-25,peer1,peer7,1795725667179,1795725671787,sender present,3286.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer1-26,peer1,peer4,1795725669072,1795725671786,sender present,2726.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer1-28,peer1,peer7,1795725670911,1795725671787,sender present,3323.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer8-6,peer8,peer2,1795725635526,1795725635895,sender present,1674.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer8-12,peer8,peer3,1795725651766,1795725671786,sender present,2483.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer8-16,peer8,peer3,1795725655958,1795725671786,sender present,2561.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer8-17,peer8,peer4,1795725658110,1795725671786,sender present,4344.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer8-18,peer8,peer7,1795725658251,1795725659082,sender present,1130.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer5-7,peer5,peer3,1795725649477,1795725671786,sender present,2770.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer5-9,peer5,peer7,1795725657873,1795725659082,sender present,1114.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer5-10,peer5,peer7,1795725658746,1795725659082,sender present,1152.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer5-12,peer5,peer7,1795725667110,1795725671787,sender present,2889.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer5-14,peer5,peer4,1795725671371,1795725671786,sender present,3775.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,3,p2p,0,30.0,3-peer5-15,peer5,peer2,1795725671384,1795725671786,sender present,3768.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer9-7,peer9,peer4,1795726546552,1795726551728,sender present,1511.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer9-8,peer9,peer4,1795726551602,1795726551728,sender present,1519.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer9-11,peer9,peer2,1795726562273,1795726563789,sender present,1460.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer9-12,peer9,peer3,1795726562846,1795726563610,sender present,906.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer9-18,peer9,peer8,1795726569287,1795726576265,sender present,987.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer9-21,peer9,peer8,1795726571753,1795726576265,sender present,997.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer9-22,peer9,peer6,1795726573456,1795726576590,sender present,914.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer9-25,peer9,peer5,1795726576485,1795726582342,sender present,3915.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer9-27,peer9,peer3,1795726580547,1795726582590,sender present,3839.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer3-2,peer3,peer2,1795726544634,1795726549697,sender away,14989.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer3-12,peer3,peer4,1795726576410,1795726582591,sender present,4983.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer3-14,peer3,peer5,1795726579705,1795726582342,sender away,5551.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer0-3,peer0,peer5,1795726544530,1795726560953,sender present,7460.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer0-6,peer0,peer2,1795726547422,1795726549697,sender present,659.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer0-9,peer0,peer6,1795726560182,1795726576590,sender present,851.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer0-15,peer0,peer5,1795726573156,1795726582342,sender present,4260.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer0-19,peer0,peer1,1795726577660,1795726579208,sender present,698.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer0-20,peer0,peer7,1795726579800,1795726582601,sender present,4931.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer6-2,peer6,peer2,1795726544959,1795726549697,sender present,962.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer6-19,peer6,peer1,1795726579014,1795726579208,sender present,2378.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer6-22,peer6,peer5,1795726581616,1795726582342,sender present,4187.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer7-5,peer7,peer5,1795726545265,1795726560953,sender present,1941.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer7-7,peer7,peer5,1795726546792,1795726560953,sender present,1956.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer7-9,peer7,peer2,1795726548140,1795726549697,sender present,1186.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer7-10,peer7,peer4,1795726549211,1795726551728,sender present,1162.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer7-12,peer7,peer1,1795726555535,1795726558514,sender present,2375.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer7-15,peer7,peer6,1795726563329,1795726576590,sender present,2302.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer7-17,peer7,peer0,1795726565632,1795726567784,sender present,1108.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer7-19,peer7,peer4,1795726570210,1795726582591,sender away,6419.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer7-21,peer7,peer6,1795726570844,1795726576590,sender present,2310.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer4-8,peer4,peer6,1795726555400,1795726576590,sender away,12478.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer4-9,peer4,peer6,1795726555927,1795726576590,sender away,12539.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer4-10,peer4,peer3,1795726556028,1795726563610,sender present,954.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer2-17,peer2,peer0,1795726566444,1795726567784,sender present,759.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer2-19,peer2,peer4,1795726572837,1795726582591,sender present,6047.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer2-20,peer2,peer8,1795726574566,1795726576265,sender present,890.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer2-22,peer2,peer1,1795726577300,1795726579208,sender present,1360.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer1-4,peer1,peer2,1795726547330,1795726549697,sender away,15404.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer1-11,peer1,peer2,1795726559589,1795726563789,sender present,1324.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer1-12,peer1,peer3,1795726562852,1795726563610,sender present,1470.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer1-13,peer1,peer3,1795726563347,1795726563610,sender present,1499.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer1-19,peer1,peer7,1795726582248,1795726582601,sender present,5874.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer8-6,peer8,peer1,1795726548881,1795726558514,sender present,706.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer8-7,peer8,peer4,1795726550172,1795726551728,sender present,1508.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer8-10,peer8,peer6,1795726555755,1795726576590,sender present,2419.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer8-11,peer8,peer2,1795726560315,1795726563789,sender present,1436.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer8-12,peer8,peer6,1795726561200,1795726576590,sender present,2432.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer8-23,peer8,peer1,1795726578791,1795726579208,sender present,707.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer8-24,peer8,peer5,1795726580165,1795726582342,sender present,4972.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,4,p2p,0,30.0,4-peer5-16,peer5,peer6,1795726568974,1795726576590,sender away,10088.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer9-5,peer9,peer4,1795727442030,1795727446335,sender present,5649.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer9-16,peer9,peer8,1795727457855,1795727468856,sender present,1178.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer9-18,peer9,peer8,1795727463851,1795727468856,sender present,1189.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer3-5,peer3,peer4,1795727441947,1795727446335,sender present,716.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer3-9,peer3,peer8,1795727445915,1795727468856,sender present,2170.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer3-11,peer3,peer8,1795727458283,1795727468856,sender present,2190.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer3-12,peer3,peer5,1795727462408,1795727467905,sender present,1158.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer3-14,peer3,peer9,1795727475268,1795727476531,sender present,1161.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer0-2,peer0,peer4,1795727436398,1795727446335,sender away,31258.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer6-1,peer6,peer0,1795727444325,1795727476531,sender present,1075.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer6-2,peer6,peer8,1795727447691,1795727468856,sender present,977.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer6-3,peer6,peer9,1795727448804,1795727449462,sender present,2361.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer6-8,peer6,peer8,1795727456250,1795727468856,sender present,989.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer6-11,peer6,peer4,1795727462968,1795727474536,sender present,1296.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer6-12,peer6,peer8,1795727463820,1795727468856,sender present,994.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer6-16,peer6,peer4,1795727470003,1795727474536,sender present,1304.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer7-16,peer7,peer5,1795727461275,1795727467905,sender present,731.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer7-17,peer7,peer0,1795727462271,1795727476531,sender present,1674.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer7-20,peer7,peer4,1795727468262,1795727474536,sender present,1719.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer7-25,peer7,peer4,1795727472537,1795727474536,sender present,1728.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer7-27,peer7,peer0,1795727476272,1795727476531,sender present,1704.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer4-11,peer4,peer0,1795727453843,1795727476531,sender present,1051.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer2-7,peer2,peer8,1795727451735,1795727468856,sender present,712.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer2-8,peer2,peer0,1795727453188,1795727476531,sender present,1496.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer2-12,peer2,peer5,1795727464437,1795727467905,sender present,1035.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer2-13,peer2,peer4,1795727464580,1795727474536,sender present,698.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer2-14,peer2,peer0,1795727465877,1795727476531,sender present,1499.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer2-17,peer2,peer4,1795727470798,1795727474536,sender present,733.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer2-21,peer2,peer9,1795727472716,1795727476531,sender present,2443.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer1-7,peer1,peer4,1795727440953,1795727446335,sender present,711.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer1-10,peer1,peer9,1795727448758,1795727449462,sender present,602.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer1-13,peer1,peer8,1795727451765,1795727468856,sender present,1404.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer1-18,peer1,peer0,1795727459821,1795727476531,sender present,959.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer1-19,peer1,peer0,1795727460240,1795727476531,sender present,992.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer8-5,peer8,peer4,1795727441186,1795727446335,sender away,29213.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer8-17,peer8,peer4,1795727472625,1795727474536,sender present,1026.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer8-18,peer8,peer9,1795727475109,1795727476531,sender present,1223.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer5-0,peer5,peer4,1795727432744,1795727446335,sender present,702.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer5-6,peer5,peer8,1795727450281,1795727468856,sender present,1717.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer5-8,peer5,peer8,1795727452212,1795727468856,sender present,1734.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer5-11,peer5,peer8,1795727453258,1795727468856,sender present,1742.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer5-12,peer5,peer8,1795727454223,1795727468856,sender present,1748.0,outbox only (k=0)
+p2p_k0_loss0_T2_churn30,5,p2p,0,30.0,5-peer5-28,peer5,peer0,1795727473708,1795727476531,sender present,1117.0,outbox only (k=0)
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer9-14,peer9,peer6,1795728910602,1795728924205,sender present,3842.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer9-15,peer9,peer7,1795728911436,1795728914221,sender present,713.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer9-16,peer9,peer6,1795728912336,1795728924205,sender present,3992.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer9-17,peer9,peer0,1795728917042,1795728924205,sender present,2496.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer6-4,peer6,peer2,1795728891161,1795728894152,sender present,1179.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer7-13,peer7,peer6,1795728915165,1795728924205,sender present,3200.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer7-14,peer7,peer6,1795728915309,1795728924205,sender present,3412.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer7-17,peer7,peer0,1795728924199,1795728924205,sender present,3618.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer2-19,peer2,peer6,1795728909542,1795728924205,sender present,3456.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer2-23,peer2,peer3,1795728916044,1795728922802,sender present,967.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer2-25,peer2,peer0,1795728923316,1795728924205,sender present,2021.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer2-26,peer2,peer0,1795728923423,1795728924205,sender present,2383.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer1-17,peer1,peer0,1795728910735,1795728924205,sender present,3113.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer1-19,peer1,peer3,1795728912289,1795728922802,sender present,770.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer1-20,peer1,peer7,1795728913026,1795728914221,sender present,730.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer1-22,peer1,peer6,1795728913960,1795728924205,sender present,3545.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer1-23,peer1,peer6,1795728919947,1795728924205,sender present,3689.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer8-17,peer8,peer6,1795728907319,1795728924205,sender present,3591.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer8-18,peer8,peer6,1795728908128,1795728924205,sender present,3716.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer8-20,peer8,peer6,1795728918357,1795728924205,sender present,4037.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer8-21,peer8,peer6,1795728924006,1795728924205,sender present,4137.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer5-9,peer5,peer6,1795728905486,1795728924205,sender present,3042.0,P2P k=1
+p2p_k1_loss0_T2_churn120,1,p2p,1,120.0,1-peer5-16,peer5,peer3,1795728921870,1795728922802,sender present,778.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer9-5,peer9,peer1,1795724631320,1795724644196,sender present,948.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer9-17,peer9,peer1,1795724643018,1795724644196,sender present,985.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer3-10,peer3,peer1,1795724635415,1795724644196,sender present,1038.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer3-14,peer3,peer1,1795724643101,1795724644196,sender present,1058.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer3-18,peer3,peer6,1795724657637,1795724661889,sender present,1621.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer3-21,peer3,peer7,1795724664567,1795724666914,sender present,1220.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer0-1,peer0,peer1,1795724626499,1795724644196,sender present,953.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer6-12,peer6,peer1,1795724666680,1795724667813,sender present,1604.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer7-7,peer7,peer1,1795724639803,1795724644196,sender present,1050.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer4-3,peer4,peer1,1795724633928,1795724644196,sender present,1016.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer4-4,peer4,peer1,1795724637238,1795724644196,sender present,1034.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer2-4,peer2,peer1,1795724634376,1795724644196,sender present,1042.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer2-20,peer2,peer7,1795724665522,1795724666914,sender present,1707.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer2-22,peer2,peer1,1795724666723,1795724667813,sender present,1761.0,P2P k=1
+p2p_k1_loss0_T2_churn120,2,p2p,1,120.0,2-peer8-23,peer8,peer6,1795724661279,1795724661889,sender present,1569.0,P2P k=1
+p2p_k1_loss0_T2_churn120,3,p2p,1,120.0,3-peer9-17,peer9,peer5,1795725576101,1795725579639,sender present,963.0,P2P k=1
+p2p_k1_loss0_T2_churn120,3,p2p,1,120.0,3-peer9-18,peer9,peer5,1795725577433,1795725579639,sender present,1014.0,P2P k=1
+p2p_k1_loss0_T2_churn120,3,p2p,1,120.0,3-peer0-34,peer0,peer5,1795725578188,1795725579639,sender present,1021.0,P2P k=1
+p2p_k1_loss0_T2_churn120,3,p2p,1,120.0,3-peer6-10,peer6,peer1,1795725553328,1795725555789,sender present,1165.0,P2P k=1
+p2p_k1_loss0_T2_churn120,3,p2p,1,120.0,3-peer6-13,peer6,peer2,1795725559744,1795725562077,sender present,882.0,P2P k=1
+p2p_k1_loss0_T2_churn120,3,p2p,1,120.0,3-peer4-10,peer4,peer5,1795725572303,1795725579639,sender present,1017.0,P2P k=1
+p2p_k1_loss0_T2_churn120,3,p2p,1,120.0,3-peer4-16,peer4,peer5,1795725577106,1795725579639,sender present,1042.0,P2P k=1
+p2p_k1_loss0_T2_churn120,3,p2p,1,120.0,3-peer8-10,peer8,peer1,1795725554963,1795725555789,sender present,859.0,P2P k=1
+p2p_k1_loss0_T2_churn120,3,p2p,1,120.0,3-peer8-14,peer8,peer2,1795725560862,1795725562077,sender present,741.0,P2P k=1
+p2p_k1_loss0_T2_churn120,3,p2p,1,120.0,3-peer8-19,peer8,peer5,1795725566576,1795725579639,sender present,973.0,P2P k=1
+p2p_k1_loss0_T2_churn120,3,p2p,1,120.0,3-peer8-25,peer8,peer5,1795725575063,1795725579639,sender present,1031.0,P2P k=1
+p2p_k1_loss0_T2_churn120,4,p2p,1,120.0,4-peer9-27,peer9,peer3,1795726470332,1795726472377,sender present,982.0,P2P k=1
+p2p_k1_loss0_T2_churn120,4,p2p,1,120.0,4-peer3-5,peer3,peer6,1795726442722,1795726449343,sender present,978.0,P2P k=1
+p2p_k1_loss0_T2_churn120,4,p2p,1,120.0,4-peer3-6,peer3,peer6,1795726444034,1795726449343,sender present,985.0,P2P k=1
+p2p_k1_loss0_T2_churn120,4,p2p,1,120.0,4-peer4-8,peer4,peer6,1795726445187,1795726449343,sender present,962.0,P2P k=1
+p2p_k1_loss0_T2_churn120,4,p2p,1,120.0,4-peer4-9,peer4,peer6,1795726445717,1795726449343,sender present,980.0,P2P k=1
+p2p_k1_loss0_T2_churn120,4,p2p,1,120.0,4-peer1-7,peer1,peer6,1795726441398,1795726449343,sender present,1313.0,P2P k=1
+p2p_k1_loss0_T2_churn120,4,p2p,1,120.0,4-peer1-8,peer1,peer6,1795726442782,1795726449343,sender present,1323.0,P2P k=1
+p2p_k1_loss0_T2_churn120,4,p2p,1,120.0,4-peer8-10,peer8,peer6,1795726445544,1795726449343,sender present,957.0,P2P k=1
+p2p_k1_loss0_T2_churn120,5,p2p,1,120.0,5-peer9-0,peer9,peer6,1795727339580,1795727352578,sender present,889.0,P2P k=1
+p2p_k1_loss0_T2_churn120,5,p2p,1,120.0,5-peer9-3,peer9,peer6,1795727343561,1795727352578,sender present,899.0,P2P k=1
+p2p_k1_loss0_T2_churn120,5,p2p,1,120.0,5-peer0-7,peer0,peer6,1795727349168,1795727352578,sender present,786.0,P2P k=1
+p2p_k1_loss0_T2_churn120,5,p2p,1,120.0,5-peer0-10,peer0,peer6,1795727352372,1795727352578,sender present,819.0,P2P k=1
+p2p_k1_loss0_T2_churn120,5,p2p,1,120.0,5-peer2-1,peer2,peer6,1795727339410,1795727352578,sender present,1781.0,P2P k=1
+p2p_k1_loss0_T2_churn120,5,p2p,1,120.0,5-peer8-0,peer8,peer6,1795727338472,1795727352578,sender present,877.0,P2P k=1
+p2p_k1_loss0_T2_churn120,5,p2p,1,120.0,5-peer8-3,peer8,peer6,1795727343340,1795727352578,sender present,895.0,P2P k=1
+p2p_k1_loss0_T2_churn120,5,p2p,1,120.0,5-peer8-4,peer8,peer6,1795727346514,1795727352578,sender present,904.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer9-7,peer9,peer6,1795728895947,1795728897839,sender present,844.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer9-12,peer9,peer8,1795728905913,1795728910568,sender present,777.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer9-14,peer9,peer6,1795728911942,1795728925573,sender present,5704.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer3-8,peer3,peer4,1795728906414,1795728913572,sender present,1779.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer3-9,peer3,peer4,1795728906773,1795728913572,sender present,1786.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer3-10,peer3,peer8,1795728907534,1795728910568,sender present,812.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer3-12,peer3,peer1,1795728917281,1795728920147,sender present,1161.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer6-3,peer6,peer3,1795728891354,1795728902994,sender present,971.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer6-5,peer6,peer8,1795728893396,1795728910568,sender away,668.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer6-13,peer6,peer0,1795728905332,1795728925543,sender away,5122.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer7-8,peer7,peer4,1795728895172,1795728913572,sender away,1732.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer7-10,peer7,peer4,1795728896897,1795728913572,sender away,1741.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer7-16,peer7,peer9,1795728924368,1795728925573,sender present,5753.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer7-17,peer7,peer0,1795728925539,1795728925543,sender present,5214.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-4,peer2,peer0,1795728888962,1795728925543,sender present,4700.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-5,peer2,peer4,1795728892535,1795728913572,sender present,1724.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-7,peer2,peer4,1795728893311,1795728913572,sender present,1728.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-8,peer2,peer0,1795728893765,1795728925543,sender present,4834.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-9,peer2,peer0,1795728894755,1795728925543,sender present,4910.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-10,peer2,peer8,1795728895631,1795728910568,sender present,686.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-12,peer2,peer4,1795728899326,1795728913572,sender present,1750.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-14,peer2,peer3,1795728901083,1795728902994,sender present,956.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-15,peer2,peer4,1795728905438,1795728913572,sender present,1767.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-17,peer2,peer8,1795728907566,1795728910568,sender present,858.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-19,peer2,peer6,1795728910884,1795728925573,sender present,4342.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-25,peer2,peer0,1795728924655,1795728925543,sender present,4960.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer2-26,peer2,peer0,1795728924785,1795728925543,sender present,5001.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer1-4,peer1,peer4,1795728887289,1795728913572,sender present,630.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer1-12,peer1,peer0,1795728901677,1795728925543,sender present,4605.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer1-13,peer1,peer8,1795728902957,1795728910568,sender present,693.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer1-15,peer1,peer8,1795728905759,1795728910568,sender present,733.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer1-16,peer1,peer4,1795728909230,1795728913572,sender present,639.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer1-17,peer1,peer0,1795728912073,1795728925543,sender present,4832.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer1-18,peer1,peer4,1795728913478,1795728913572,sender present,646.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer1-20,peer1,peer7,1795728914370,1795728916687,sender present,2609.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer1-21,peer1,peer9,1795728914388,1795728925573,sender present,5411.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer1-22,peer1,peer6,1795728915300,1795728925573,sender present,5436.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer1-23,peer1,peer6,1795728921287,1795728925573,sender present,5484.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer8-4,peer8,peer3,1795728889325,1795728902994,sender away,896.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer8-6,peer8,peer0,1795728891908,1795728925543,sender present,4508.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer8-20,peer8,peer6,1795728919698,1795728925573,sender present,4168.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer8-21,peer8,peer6,1795728925346,1795728925573,sender present,4393.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer5-6,peer5,peer3,1795728899536,1795728902994,sender present,1027.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer5-8,peer5,peer4,1795728905789,1795728913572,sender present,744.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer5-11,peer5,peer0,1795728909379,1795728925543,sender present,4674.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer5-13,peer5,peer4,1795728911144,1795728913572,sender present,767.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer5-15,peer5,peer9,1795728920819,1795728925573,sender present,4568.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer5-16,peer5,peer3,1795728923209,1795728925543,sender present,4862.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer5-17,peer5,peer9,1795728923398,1795728925573,sender present,4576.0,P2P k=1
+p2p_k1_loss0_T2_churn30,1,p2p,1,30.0,1-peer5-19,peer5,peer3,1795728924965,1795728925543,sender present,4878.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer9-5,peer9,peer1,1795724745971,1795724757800,sender away,2207.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer9-9,peer9,peer4,1795724750218,1795724751883,sender away,1856.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer9-22,peer9,peer5,1795724768984,1795724782472,sender present,4685.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer9-26,peer9,peer5,1795724776748,1795724782472,sender present,4802.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer3-9,peer3,peer7,1795724748948,1795724782477,sender present,5286.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer3-10,peer3,peer1,1795724750075,1795724757800,sender present,791.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer3-14,peer3,peer1,1795724757760,1795724757800,sender present,803.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer0-1,peer0,peer1,1795724741158,1795724757800,sender present,731.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer0-7,peer0,peer4,1795724748803,1795724751883,sender present,1108.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer0-10,peer0,peer9,1795724755257,1795724763505,sender present,629.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer0-12,peer0,peer9,1795724762328,1795724763505,sender present,652.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer0-14,peer0,peer1,1795724768536,1795724782472,sender present,4357.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer0-17,peer0,peer3,1795724777410,1795724782472,sender present,4286.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer6-3,peer6,peer4,1795724749344,1795724751883,sender present,1844.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer6-5,peer6,peer7,1795724759187,1795724782477,sender present,4553.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer6-6,peer6,peer9,1795724759488,1795724763505,sender present,1073.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer6-7,peer6,peer7,1795724761717,1795724782477,sender present,4707.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer6-9,peer6,peer5,1795724773702,1795724782472,sender present,4858.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer6-12,peer6,peer1,1795724781348,1795724782472,sender present,4552.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer4-6,peer4,peer7,1795724758318,1795724782477,sender present,4718.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer4-13,peer4,peer3,1795724773091,1795724782472,sender present,4547.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer4-14,peer4,peer8,1795724773784,1795724773821,sender present,980.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-2,peer2,peer8,1795724746529,1795724754486,sender present,1219.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-3,peer2,peer7,1795724746630,1795724782477,sender present,5267.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-4,peer2,peer1,1795724749035,1795724757800,sender present,779.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-6,peer2,peer9,1795724757197,1795724763505,sender present,1602.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-9,peer2,peer7,1795724762996,1795724782477,sender present,4821.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-10,peer2,peer1,1795724766888,1795724782472,sender present,4376.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-11,peer2,peer5,1795724767606,1795724782472,sender present,4725.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-12,peer2,peer1,1795724768788,1795724782472,sender present,4601.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-15,peer2,peer7,1795724772010,1795724782477,sender present,4861.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-16,peer2,peer3,1795724772696,1795724782472,sender present,4424.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-17,peer2,peer1,1795724774760,1795724782472,sender present,4700.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-20,peer2,peer7,1795724780199,1795724782477,sender present,4866.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-22,peer2,peer1,1795724781382,1795724782472,sender present,4846.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer2-23,peer2,peer3,1795724781839,1795724782472,sender present,4605.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer8-1,peer8,peer1,1795724738780,1795724757800,sender present,1286.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer8-9,peer8,peer9,1795724755932,1795724763505,sender present,1055.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer8-11,peer8,peer7,1795724759324,1795724782477,sender present,4333.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer8-14,peer8,peer5,1795724765572,1795724782472,sender present,4530.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer8-24,peer8,peer3,1795724777359,1795724782472,sender present,4680.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer8-28,peer8,peer3,1795724781460,1795724782472,sender present,4829.0,P2P k=1
+p2p_k1_loss0_T2_churn30,2,p2p,1,30.0,2-peer5-0,peer5,peer1,1795724738525,1795724757800,sender present,1085.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer9-15,peer9,peer4,1795725685961,1795725696459,sender away,7195.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer0-5,peer0,peer2,1795725659053,1795725660564,sender present,745.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer0-19,peer0,peer3,1795725673184,1795725696457,sender present,6813.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer0-36,peer0,peer7,1795725696351,1795725696460,sender present,6551.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer6-15,peer6,peer3,1795725682972,1795725696457,sender present,7512.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer6-17,peer6,peer3,1795725685002,1795725696457,sender present,7517.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer6-19,peer6,peer4,1795725685718,1795725696459,sender present,7071.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer6-21,peer6,peer4,1795725688109,1795725696459,sender present,7126.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer7-7,peer7,peer3,1795725663281,1795725696457,sender away,7152.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer7-11,peer7,peer3,1795725671636,1795725696457,sender away,7429.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer7-17,peer7,peer3,1795725687840,1795725696457,sender away,7475.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer7-20,peer7,peer6,1795725689685,1795725691396,sender away,12653.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer4-3,peer4,peer3,1795725663032,1795725696457,sender away,7039.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer2-4,peer2,peer3,1795725668799,1795725696457,sender present,7228.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer2-9,peer2,peer3,1795725680171,1795725696457,sender present,7478.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer2-11,peer2,peer3,1795725685379,1795725696457,sender present,7500.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer1-15,peer1,peer3,1795725670575,1795725696457,sender present,7363.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer1-19,peer1,peer7,1795725679676,1795725683752,sender present,1518.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer1-25,peer1,peer7,1795725691847,1795725696460,sender present,6671.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer1-26,peer1,peer4,1795725693749,1795725696459,sender present,6478.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer1-28,peer1,peer7,1795725695588,1795725696460,sender present,6873.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer8-6,peer8,peer2,1795725660196,1795725660564,sender present,799.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer8-12,peer8,peer3,1795725676435,1795725696457,sender present,6699.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer8-16,peer8,peer3,1795725680626,1795725696457,sender present,6912.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer8-17,peer8,peer4,1795725682779,1795725696459,sender present,7146.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer8-18,peer8,peer7,1795725682920,1795725683752,sender present,1537.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer5-7,peer5,peer3,1795725674147,1795725696457,sender present,7483.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer5-9,peer5,peer7,1795725682545,1795725683752,sender present,693.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer5-10,peer5,peer7,1795725683419,1795725683752,sender present,702.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer5-12,peer5,peer7,1795725691808,1795725696460,sender present,6953.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer5-14,peer5,peer4,1795725696043,1795725696459,sender present,6818.0,P2P k=1
+p2p_k1_loss0_T2_churn30,3,p2p,1,30.0,3-peer5-15,peer5,peer2,1795725696063,1795725696457,sender present,6300.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer9-7,peer9,peer4,1795726574752,1795726579931,sender present,617.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer9-8,peer9,peer4,1795726579801,1795726579931,sender present,628.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer9-11,peer9,peer2,1795726590478,1795726591991,sender present,1240.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer9-12,peer9,peer3,1795726591049,1795726591812,sender present,969.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer9-18,peer9,peer8,1795726597492,1795726604472,sender present,6957.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer9-21,peer9,peer8,1795726599957,1795726604472,sender present,7272.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer9-22,peer9,peer6,1795726601660,1795726604793,sender present,4471.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer9-25,peer9,peer5,1795726604692,1795726610545,sender present,2622.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer9-27,peer9,peer3,1795726608747,1795726610791,sender present,2563.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer3-2,peer3,peer2,1795726572826,1795726577900,sender away,607.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer3-12,peer3,peer4,1795726604614,1795726610791,sender present,2754.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer3-14,peer3,peer5,1795726607922,1795726610545,sender away,2664.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer0-3,peer0,peer5,1795726572715,1795726589156,sender present,2041.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer0-6,peer0,peer2,1795726575624,1795726577900,sender present,580.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer0-9,peer0,peer6,1795726588385,1795726604793,sender present,4392.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer0-15,peer0,peer5,1795726601357,1795726610545,sender present,2556.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer0-19,peer0,peer1,1795726605884,1795726607411,sender present,3708.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer0-20,peer0,peer7,1795726608004,1795726610795,sender present,2308.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer6-2,peer6,peer2,1795726573153,1795726577900,sender present,621.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer6-22,peer6,peer5,1795726609830,1795726610545,sender present,2725.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer7-5,peer7,peer5,1795726573468,1795726589156,sender present,2057.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer7-7,peer7,peer5,1795726574994,1795726589156,sender present,2062.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer7-9,peer7,peer2,1795726576344,1795726577900,sender present,643.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer7-10,peer7,peer4,1795726577414,1795726579931,sender present,1191.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer7-12,peer7,peer1,1795726583825,1795726586717,sender present,4382.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer7-15,peer7,peer6,1795726591532,1795726604793,sender present,4899.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer7-17,peer7,peer0,1795726593836,1795726595987,sender present,648.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer7-19,peer7,peer4,1795726598412,1795726610791,sender away,2758.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer7-21,peer7,peer6,1795726599047,1795726604793,sender present,4979.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer7-24,peer7,peer4,1795726607717,1795726610791,sender away,,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer4-8,peer4,peer6,1795726583610,1795726604793,sender away,4600.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer4-9,peer4,peer6,1795726584151,1795726604793,sender away,4716.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer4-10,peer4,peer3,1795726584250,1795726591812,sender present,1372.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer2-17,peer2,peer0,1795726594647,1795726595987,sender present,664.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer2-19,peer2,peer4,1795726601038,1795726610791,sender present,2766.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer2-20,peer2,peer8,1795726602769,1795726604472,sender present,6812.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer2-22,peer2,peer1,1795726605505,1795726607411,sender present,4040.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer1-4,peer1,peer2,1795726575529,1795726577900,sender away,633.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer1-12,peer1,peer3,1795726591054,1795726591812,sender present,1381.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer1-13,peer1,peer3,1795726591549,1795726591812,sender present,1388.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer8-6,peer8,peer1,1795726577083,1795726586717,sender present,4427.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer8-7,peer8,peer4,1795726578374,1795726579931,sender present,1159.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer8-10,peer8,peer6,1795726583964,1795726604793,sender present,4665.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer8-11,peer8,peer2,1795726588518,1795726591991,sender present,1142.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer8-12,peer8,peer6,1795726589402,1795726604793,sender present,4844.0,P2P k=1
+p2p_k1_loss0_T2_churn30,4,p2p,1,30.0,4-peer5-16,peer5,peer6,1795726597176,1795726604793,sender away,4944.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer9-5,peer9,peer4,1795727490820,1795727495125,sender present,6631.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer9-16,peer9,peer8,1795727506640,1795727517646,sender present,1710.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer9-18,peer9,peer8,1795727512641,1795727517646,sender present,1730.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer3-5,peer3,peer4,1795727490748,1795727495125,sender present,6146.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer3-9,peer3,peer8,1795727494705,1795727517646,sender present,1917.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer3-11,peer3,peer8,1795727507065,1795727517646,sender present,1921.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer3-12,peer3,peer5,1795727511198,1795727516695,sender present,775.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer3-14,peer3,peer9,1795727524059,1795727525323,sender present,1326.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer0-2,peer0,peer4,1795727485188,1795727495125,sender away,6110.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer6-1,peer6,peer0,1795727493118,1795727525321,sender present,1324.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer6-2,peer6,peer8,1795727496472,1795727517646,sender present,1669.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer6-3,peer6,peer9,1795727497659,1795727498252,sender present,5583.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer6-8,peer6,peer8,1795727505041,1795727517646,sender present,1705.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer6-11,peer6,peer4,1795727511758,1795727523326,sender present,2067.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer6-12,peer6,peer8,1795727512611,1795727517646,sender present,1715.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer6-16,peer6,peer4,1795727518793,1795727523326,sender present,2110.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer7-16,peer7,peer5,1795727510065,1795727516695,sender present,780.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer7-17,peer7,peer0,1795727511064,1795727525321,sender present,1422.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer7-20,peer7,peer4,1795727517052,1795727523326,sender present,2243.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer7-25,peer7,peer4,1795727521328,1795727523326,sender present,2302.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer7-27,peer7,peer0,1795727525074,1795727525321,sender present,1440.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer4-11,peer4,peer0,1795727502633,1795727525321,sender present,2116.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer2-7,peer2,peer8,1795727500547,1795727517646,sender present,771.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer2-8,peer2,peer0,1795727501991,1795727525321,sender present,2088.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer2-12,peer2,peer5,1795727513226,1795727516695,sender present,859.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer2-13,peer2,peer4,1795727513370,1795727523326,sender present,2201.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer2-14,peer2,peer0,1795727514668,1795727525321,sender present,1539.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer2-17,peer2,peer4,1795727519589,1795727523326,sender present,2275.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer2-21,peer2,peer9,1795727521506,1795727525323,sender present,1265.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer1-7,peer1,peer4,1795727489743,1795727495125,sender present,4821.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer1-10,peer1,peer9,1795727497556,1795727498252,sender present,5466.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer1-13,peer1,peer8,1795727500555,1795727517646,sender present,746.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer1-18,peer1,peer0,1795727508610,1795727525321,sender present,1520.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer1-19,peer1,peer0,1795727509029,1795727525321,sender present,1531.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer8-5,peer8,peer4,1795727489964,1795727495125,sender away,6468.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer8-17,peer8,peer4,1795727521416,1795727523326,sender present,999.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer8-18,peer8,peer9,1795727523900,1795727525323,sender present,1290.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer5-0,peer5,peer4,1795727481534,1795727495125,sender present,5341.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer5-6,peer5,peer8,1795727499072,1795727517646,sender present,1674.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer5-8,peer5,peer8,1795727501004,1795727517646,sender present,1692.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer5-11,peer5,peer8,1795727502050,1795727517646,sender present,1698.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer5-12,peer5,peer8,1795727503016,1795727517646,sender present,1838.0,P2P k=1
+p2p_k1_loss0_T2_churn30,5,p2p,1,30.0,5-peer5-28,peer5,peer0,1795727522498,1795727525321,sender present,1544.0,P2P k=1
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer9-14,peer9,peer6,1795728912093,1795728925695,sender present,4896.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer9-15,peer9,peer7,1795728912924,1795728915709,sender present,700.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer9-16,peer9,peer6,1795728913825,1795728925695,sender present,5033.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer9-17,peer9,peer0,1795728918530,1795728925692,sender present,4701.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer6-4,peer6,peer2,1795728892650,1795728895640,sender present,893.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer7-13,peer7,peer6,1795728916654,1795728925695,sender present,4923.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer7-14,peer7,peer6,1795728916798,1795728925695,sender present,5036.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer7-17,peer7,peer0,1795728925688,1795728925692,sender present,4935.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer2-19,peer2,peer6,1795728911036,1795728925695,sender present,4728.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer2-23,peer2,peer3,1795728917532,1795728924290,sender present,3591.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer2-25,peer2,peer0,1795728924861,1795728925692,sender present,4869.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer2-26,peer2,peer0,1795728924948,1795728925692,sender present,4909.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer1-17,peer1,peer0,1795728912222,1795728925692,sender present,4425.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer1-19,peer1,peer3,1795728913777,1795728924290,sender present,3772.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer1-20,peer1,peer7,1795728914515,1795728915709,sender present,753.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer1-22,peer1,peer6,1795728915448,1795728925695,sender present,5106.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer1-23,peer1,peer6,1795728921434,1795728925695,sender present,5163.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer8-17,peer8,peer6,1795728908805,1795728925695,sender present,4544.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer8-18,peer8,peer6,1795728909616,1795728925695,sender present,4751.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer8-20,peer8,peer6,1795728919847,1795728925695,sender present,5133.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer8-21,peer8,peer6,1795728925496,1795728925695,sender present,5189.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer5-9,peer5,peer6,1795728906974,1795728925695,sender present,4431.0,P2P k=3
+p2p_k3_loss0_T2_churn120,1,p2p,3,120.0,1-peer5-16,peer5,peer3,1795728923359,1795728924290,sender present,3720.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer9-5,peer9,peer1,1795724654338,1795724667219,sender present,1955.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer9-17,peer9,peer1,1795724666040,1795724667219,sender present,2066.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer3-10,peer3,peer1,1795724658447,1795724667219,sender present,2013.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer3-14,peer3,peer1,1795724666124,1795724667219,sender present,2075.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer3-18,peer3,peer6,1795724680661,1795724684912,sender present,902.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer3-21,peer3,peer7,1795724687589,1795724689937,sender present,3035.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer0-1,peer0,peer1,1795724649523,1795724667219,sender present,1773.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer6-12,peer6,peer1,1795724689703,1795724690836,sender present,3783.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer7-7,peer7,peer1,1795724662826,1795724667219,sender present,2046.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer4-3,peer4,peer1,1795724656951,1795724667219,sender present,1964.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer4-4,peer4,peer1,1795724660263,1795724667219,sender present,2027.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer2-4,peer2,peer1,1795724657400,1795724667219,sender present,2002.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer2-20,peer2,peer7,1795724688552,1795724689937,sender present,3107.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer2-22,peer2,peer1,1795724689746,1795724690836,sender present,3722.0,P2P k=3
+p2p_k3_loss0_T2_churn120,2,p2p,3,120.0,2-peer8-23,peer8,peer6,1795724684304,1795724684912,sender present,912.0,P2P k=3
+p2p_k3_loss0_T2_churn120,3,p2p,3,120.0,3-peer9-17,peer9,peer5,1795725579167,1795725582705,sender present,1059.0,P2P k=3
+p2p_k3_loss0_T2_churn120,3,p2p,3,120.0,3-peer9-18,peer9,peer5,1795725580499,1795725582705,sender present,1123.0,P2P k=3
+p2p_k3_loss0_T2_churn120,3,p2p,3,120.0,3-peer0-34,peer0,peer5,1795725581254,1795725582705,sender present,1318.0,P2P k=3
+p2p_k3_loss0_T2_churn120,3,p2p,3,120.0,3-peer6-10,peer6,peer1,1795725556374,1795725558855,sender present,1008.0,P2P k=3
+p2p_k3_loss0_T2_churn120,3,p2p,3,120.0,3-peer6-13,peer6,peer2,1795725562807,1795725565143,sender present,826.0,P2P k=3
+p2p_k3_loss0_T2_churn120,3,p2p,3,120.0,3-peer4-10,peer4,peer5,1795725575377,1795725582705,sender present,1101.0,P2P k=3
+p2p_k3_loss0_T2_churn120,3,p2p,3,120.0,3-peer4-16,peer4,peer5,1795725580171,1795725582705,sender present,1197.0,P2P k=3
+p2p_k3_loss0_T2_churn120,3,p2p,3,120.0,3-peer8-10,peer8,peer1,1795725558028,1795725558855,sender present,1021.0,P2P k=3
+p2p_k3_loss0_T2_churn120,3,p2p,3,120.0,3-peer8-14,peer8,peer2,1795725563927,1795725565143,sender present,907.0,P2P k=3
+p2p_k3_loss0_T2_churn120,3,p2p,3,120.0,3-peer8-19,peer8,peer5,1795725569642,1795725582705,sender present,1065.0,P2P k=3
+p2p_k3_loss0_T2_churn120,3,p2p,3,120.0,3-peer8-25,peer8,peer5,1795725578129,1795725582705,sender present,1131.0,P2P k=3
+p2p_k3_loss0_T2_churn120,4,p2p,3,120.0,4-peer9-27,peer9,peer3,1795726491713,1795726493759,sender present,803.0,P2P k=3
+p2p_k3_loss0_T2_churn120,4,p2p,3,120.0,4-peer3-5,peer3,peer6,1795726464102,1795726470724,sender present,806.0,P2P k=3
+p2p_k3_loss0_T2_churn120,4,p2p,3,120.0,4-peer3-6,peer3,peer6,1795726465416,1795726470724,sender present,842.0,P2P k=3
+p2p_k3_loss0_T2_churn120,4,p2p,3,120.0,4-peer4-8,peer4,peer6,1795726466570,1795726470724,sender present,857.0,P2P k=3
+p2p_k3_loss0_T2_churn120,4,p2p,3,120.0,4-peer4-9,peer4,peer6,1795726467098,1795726470724,sender present,892.0,P2P k=3
+p2p_k3_loss0_T2_churn120,4,p2p,3,120.0,4-peer1-7,peer1,peer6,1795726462781,1795726470724,sender present,765.0,P2P k=3
+p2p_k3_loss0_T2_churn120,4,p2p,3,120.0,4-peer1-8,peer1,peer6,1795726464160,1795726470724,sender present,833.0,P2P k=3
+p2p_k3_loss0_T2_churn120,4,p2p,3,120.0,4-peer8-10,peer8,peer6,1795726466926,1795726470724,sender present,876.0,P2P k=3
+p2p_k3_loss0_T2_churn120,5,p2p,3,120.0,5-peer9-0,peer9,peer6,1795727344145,1795727357142,sender present,754.0,P2P k=3
+p2p_k3_loss0_T2_churn120,5,p2p,3,120.0,5-peer9-3,peer9,peer6,1795727348130,1795727357142,sender present,807.0,P2P k=3
+p2p_k3_loss0_T2_churn120,5,p2p,3,120.0,5-peer0-7,peer0,peer6,1795727353733,1795727357142,sender present,875.0,P2P k=3
+p2p_k3_loss0_T2_churn120,5,p2p,3,120.0,5-peer0-10,peer0,peer6,1795727356941,1795727357142,sender present,883.0,P2P k=3
+p2p_k3_loss0_T2_churn120,5,p2p,3,120.0,5-peer2-1,peer2,peer6,1795727343975,1795727357142,sender present,717.0,P2P k=3
+p2p_k3_loss0_T2_churn120,5,p2p,3,120.0,5-peer8-0,peer8,peer6,1795727343029,1795727357142,sender present,684.0,P2P k=3
+p2p_k3_loss0_T2_churn120,5,p2p,3,120.0,5-peer8-3,peer8,peer6,1795727347907,1795727357142,sender present,796.0,P2P k=3
+p2p_k3_loss0_T2_churn120,5,p2p,3,120.0,5-peer8-4,peer8,peer6,1795727351078,1795727357142,sender present,830.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer9-7,peer9,peer6,1795728983439,1795728985343,sender present,962.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer9-12,peer9,peer8,1795728993416,1795728998072,sender present,889.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer9-14,peer9,peer6,1795728999445,1795729013050,sender away,2403.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer3-8,peer3,peer4,1795728993913,1795729001076,sender present,1253.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer3-9,peer3,peer4,1795728994277,1795729001076,sender present,1267.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer3-10,peer3,peer8,1795728995039,1795728998072,sender present,894.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer3-12,peer3,peer1,1795729004786,1795729007651,sender present,832.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer6-3,peer6,peer3,1795728978857,1795728990498,sender present,852.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer6-5,peer6,peer8,1795728980900,1795728998072,sender away,873.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer6-13,peer6,peer0,1795728992882,1795729013047,sender away,3997.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer7-8,peer7,peer4,1795728982674,1795729001076,sender away,1205.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer7-10,peer7,peer4,1795728984401,1795729001076,sender away,1215.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer7-16,peer7,peer9,1795729011861,1795729013051,sender present,5294.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer7-17,peer7,peer0,1795729013041,1795729013047,sender present,5888.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-4,peer2,peer0,1795728976464,1795729013047,sender present,2831.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-5,peer2,peer4,1795728980039,1795729001076,sender present,1178.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-7,peer2,peer4,1795728980816,1795729001076,sender present,1195.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-8,peer2,peer0,1795728981268,1795729013047,sender present,3818.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-9,peer2,peer0,1795728982259,1795729013047,sender present,4050.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-10,peer2,peer8,1795728983135,1795728998072,sender present,884.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-12,peer2,peer4,1795728986829,1795729001076,sender present,1224.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-14,peer2,peer3,1795728988591,1795728990498,sender present,892.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-15,peer2,peer4,1795728992961,1795729001076,sender present,1232.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-17,peer2,peer8,1795728995069,1795728998072,sender present,900.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-19,peer2,peer6,1795728998386,1795729013050,sender present,2207.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-25,peer2,peer0,1795729012160,1795729013047,sender present,5436.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer2-26,peer2,peer0,1795729012267,1795729013047,sender present,5598.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer1-4,peer1,peer4,1795728974798,1795729001076,sender present,1157.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer1-12,peer1,peer0,1795728989182,1795729013047,sender present,4173.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer1-13,peer1,peer8,1795728990461,1795728998072,sender present,923.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer1-15,peer1,peer8,1795728993263,1795728998072,sender present,929.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer1-16,peer1,peer4,1795728996735,1795729001076,sender present,1283.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer1-17,peer1,peer0,1795728999581,1795729013047,sender present,5138.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer1-18,peer1,peer4,1795729000982,1795729001076,sender present,1300.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer1-20,peer1,peer7,1795729001869,1795729004190,sender present,814.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer1-21,peer1,peer9,1795729001892,1795729013051,sender present,5115.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer1-22,peer1,peer6,1795729002803,1795729013050,sender present,2794.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer1-23,peer1,peer6,1795729008792,1795729013050,sender present,3919.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer8-4,peer8,peer3,1795728976829,1795728990498,sender away,812.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer8-6,peer8,peer0,1795728979412,1795729013047,sender present,3047.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer8-20,peer8,peer6,1795729007200,1795729013050,sender present,3364.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer8-21,peer8,peer6,1795729012849,1795729013050,sender present,4115.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer5-6,peer5,peer3,1795728987041,1795728990498,sender present,874.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer5-8,peer5,peer4,1795728993293,1795729001076,sender present,1278.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer5-11,peer5,peer0,1795728996886,1795729013047,sender present,4799.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer5-13,peer5,peer4,1795728998651,1795729001076,sender present,1292.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer5-15,peer5,peer9,1795729008323,1795729013051,sender present,5071.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer5-16,peer5,peer3,1795729010713,1795729013047,sender present,2932.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer5-17,peer5,peer9,1795729010904,1795729013051,sender present,5351.0,P2P k=3
+p2p_k3_loss0_T2_churn30,1,p2p,3,30.0,1-peer5-19,peer5,peer3,1795729012466,1795729013047,sender present,3542.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer9-5,peer9,peer1,1795724809065,1795724820884,sender away,764.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer9-9,peer9,peer4,1795724813303,1795724814967,sender away,940.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer9-22,peer9,peer5,1795724832068,1795724845557,sender present,2495.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer9-26,peer9,peer5,1795724839824,1795724845557,sender present,2562.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer3-9,peer3,peer7,1795724812032,1795724845558,sender present,2186.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer3-10,peer3,peer1,1795724813159,1795724820884,sender present,827.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer3-14,peer3,peer1,1795724820845,1795724820884,sender present,812.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer0-1,peer0,peer1,1795724804242,1795724820884,sender present,724.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer0-7,peer0,peer4,1795724811886,1795724814967,sender present,915.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer0-10,peer0,peer9,1795724818336,1795724826589,sender present,743.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer0-12,peer0,peer9,1795724825413,1795724826589,sender present,760.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer0-14,peer0,peer1,1795724831619,1795724845556,sender present,2594.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer0-17,peer0,peer3,1795724840498,1795724845556,sender present,2811.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer6-3,peer6,peer4,1795724812427,1795724814967,sender present,934.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer6-5,peer6,peer7,1795724822272,1795724845558,sender present,2419.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer6-6,peer6,peer9,1795724822571,1795724826589,sender present,778.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer6-7,peer6,peer7,1795724824802,1795724845558,sender present,2640.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer6-9,peer6,peer5,1795724836786,1795724845557,sender present,2272.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer6-12,peer6,peer1,1795724844429,1795724845556,sender present,2622.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer4-6,peer4,peer7,1795724821403,1795724845558,sender present,2335.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer4-13,peer4,peer3,1795724836175,1795724845556,sender present,2799.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer4-14,peer4,peer8,1795724836868,1795724836905,sender present,727.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-2,peer2,peer8,1795724809613,1795724817570,sender present,1252.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-3,peer2,peer7,1795724809716,1795724845558,sender present,2013.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-4,peer2,peer1,1795724812120,1795724820884,sender present,818.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-6,peer2,peer9,1795724820286,1795724826589,sender present,768.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-9,peer2,peer7,1795724826084,1795724845558,sender present,2250.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-10,peer2,peer1,1795724829973,1795724845556,sender present,2397.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-11,peer2,peer5,1795724830690,1795724845557,sender present,2440.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-12,peer2,peer1,1795724831874,1795724845556,sender present,2696.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-15,peer2,peer7,1795724835096,1795724845558,sender present,2365.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-16,peer2,peer3,1795724835781,1795724845556,sender present,2758.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-17,peer2,peer1,1795724837845,1795724845556,sender present,2738.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-20,peer2,peer7,1795724843266,1795724845558,sender present,2384.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-22,peer2,peer1,1795724844467,1795724845556,sender present,2764.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer2-23,peer2,peer3,1795724844924,1795724845556,sender present,2819.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer8-1,peer8,peer1,1795724801880,1795724820884,sender present,735.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer8-9,peer8,peer9,1795724819016,1795724826589,sender present,764.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer8-11,peer8,peer7,1795724822408,1795724845558,sender present,2273.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer8-14,peer8,peer5,1795724828669,1795724845557,sender present,2373.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer8-24,peer8,peer3,1795724840443,1795724845556,sender present,2812.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer8-28,peer8,peer3,1795724844521,1795724845556,sender present,2837.0,P2P k=3
+p2p_k3_loss0_T2_churn30,2,p2p,3,30.0,2-peer5-0,peer5,peer1,1795724801611,1795724820884,sender present,744.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer9-15,peer9,peer4,1795725746965,1795725757463,sender away,2558.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer0-5,peer0,peer2,1795725720083,1795725721574,sender present,1443.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer0-19,peer0,peer3,1795725734189,1795725757461,sender present,2647.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer0-36,peer0,peer7,1795725757356,1795725757465,sender present,2649.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer6-15,peer6,peer3,1795725743979,1795725757461,sender present,2753.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer6-17,peer6,peer3,1795725746009,1795725757461,sender present,2921.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer6-19,peer6,peer4,1795725746723,1795725757463,sender present,2795.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer6-21,peer6,peer4,1795725749115,1795725757463,sender present,2880.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer7-7,peer7,peer3,1795725724299,1795725757461,sender away,2759.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer7-11,peer7,peer3,1795725732642,1795725757461,sender away,2839.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer7-17,peer7,peer3,1795725748841,1795725757461,sender away,2798.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer7-20,peer7,peer6,1795725750693,1795725752403,sender away,753.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer4-3,peer4,peer3,1795725724041,1795725757461,sender away,2697.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer2-4,peer2,peer3,1795725729807,1795725757461,sender present,2786.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer2-9,peer2,peer3,1795725741178,1795725757461,sender present,2684.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer2-11,peer2,peer3,1795725746383,1795725757461,sender present,2781.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer1-15,peer1,peer3,1795725731581,1795725757461,sender present,2802.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer1-19,peer1,peer7,1795725740689,1795725744757,sender present,709.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer1-25,peer1,peer7,1795725752853,1795725757465,sender present,2537.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer1-26,peer1,peer4,1795725754748,1795725757463,sender present,2426.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer1-28,peer1,peer7,1795725756586,1795725757465,sender present,2591.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer8-6,peer8,peer2,1795725721230,1795725721574,sender present,1496.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer8-12,peer8,peer3,1795725737441,1795725757461,sender present,2964.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer8-16,peer8,peer3,1795725741632,1795725757461,sender present,2694.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer8-17,peer8,peer4,1795725743785,1795725757463,sender present,2706.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer8-18,peer8,peer7,1795725743926,1795725744757,sender present,777.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer5-7,peer5,peer3,1795725735155,1795725757461,sender present,2956.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer5-9,peer5,peer7,1795725743548,1795725744757,sender present,752.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer5-10,peer5,peer7,1795725744420,1795725744757,sender present,780.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer5-12,peer5,peer7,1795725752785,1795725757465,sender present,2458.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer5-14,peer5,peer4,1795725757044,1795725757463,sender present,2489.0,P2P k=3
+p2p_k3_loss0_T2_churn30,3,p2p,3,30.0,3-peer5-15,peer5,peer2,1795725757056,1795725757461,sender present,2479.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer9-7,peer9,peer4,1795726614066,1795726619244,sender present,1687.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer9-8,peer9,peer4,1795726619114,1795726619244,sender present,1121.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer9-11,peer9,peer2,1795726629790,1795726631305,sender present,1445.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer9-12,peer9,peer3,1795726630363,1795726631125,sender present,1848.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer9-18,peer9,peer8,1795726636827,1795726643781,sender present,833.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer9-21,peer9,peer8,1795726639268,1795726643781,sender present,845.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer9-22,peer9,peer6,1795726640975,1795726644106,sender present,1139.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer9-25,peer9,peer5,1795726644000,1795726649858,sender present,2245.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer9-27,peer9,peer3,1795726648058,1795726650104,sender present,2200.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer3-2,peer3,peer2,1795726612140,1795726617213,sender away,1004.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer3-12,peer3,peer4,1795726643925,1795726650104,sender present,3047.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer3-14,peer3,peer5,1795726647224,1795726649858,sender away,2248.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer0-3,peer0,peer5,1795726612028,1795726628469,sender present,2013.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer0-6,peer0,peer2,1795726614938,1795726617213,sender present,1034.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer0-9,peer0,peer6,1795726627744,1795726644106,sender present,1144.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer0-15,peer0,peer5,1795726640671,1795726649858,sender present,2181.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer0-19,peer0,peer1,1795726645177,1795726646724,sender present,792.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer0-20,peer0,peer7,1795726647315,1795726650119,sender present,2383.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer6-2,peer6,peer2,1795726612468,1795726617213,sender present,1032.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer6-19,peer6,peer1,1795726646530,1795726646724,sender present,901.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer6-22,peer6,peer5,1795726649129,1795726649858,sender present,2280.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer7-5,peer7,peer5,1795726612780,1795726628469,sender present,1994.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer7-7,peer7,peer5,1795726614312,1795726628469,sender present,2005.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer7-9,peer7,peer2,1795726615696,1795726617213,sender present,1041.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer7-10,peer7,peer4,1795726616727,1795726619244,sender present,1010.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer7-12,peer7,peer1,1795726623054,1795726626030,sender present,843.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer7-15,peer7,peer6,1795726630867,1795726644106,sender present,1068.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer7-17,peer7,peer0,1795726633152,1795726635300,sender present,2129.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer7-19,peer7,peer4,1795726637725,1795726650104,sender away,2874.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer7-21,peer7,peer6,1795726638361,1795726644106,sender present,1112.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer7-24,peer7,peer4,1795726647013,1795726650104,sender away,,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer4-8,peer4,peer6,1795726622920,1795726644106,sender away,1051.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer4-9,peer4,peer6,1795726623442,1795726644106,sender away,1126.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer4-10,peer4,peer3,1795726623544,1795726631125,sender present,1789.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer2-17,peer2,peer0,1795726633969,1795726635300,sender present,2151.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer2-19,peer2,peer4,1795726640351,1795726650104,sender present,2898.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer2-20,peer2,peer8,1795726642081,1795726643781,sender present,852.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer2-22,peer2,peer1,1795726644815,1795726646724,sender present,749.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer1-4,peer1,peer2,1795726614842,1795726617213,sender away,1028.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer1-11,peer1,peer2,1795726627105,1795726631305,sender present,1546.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer1-12,peer1,peer3,1795726630369,1795726631125,sender present,1820.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer1-13,peer1,peer3,1795726630896,1795726631125,sender present,1859.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer1-19,peer1,peer7,1795726649764,1795726650119,sender present,2422.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer8-6,peer8,peer1,1795726616396,1795726626030,sender present,804.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer8-7,peer8,peer4,1795726617688,1795726619244,sender present,1083.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer8-10,peer8,peer6,1795726623272,1795726644106,sender present,1026.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer8-11,peer8,peer2,1795726627831,1795726631305,sender present,1418.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer8-12,peer8,peer6,1795726628715,1795726644106,sender present,1156.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer8-23,peer8,peer1,1795726646308,1795726646724,sender present,891.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer8-24,peer8,peer5,1795726647681,1795726649858,sender present,2308.0,P2P k=3
+p2p_k3_loss0_T2_churn30,4,p2p,3,30.0,4-peer5-16,peer5,peer6,1795726636492,1795726644106,sender away,1200.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer9-5,peer9,peer4,1795727526187,1795727530492,sender present,961.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer9-16,peer9,peer8,1795727542007,1795727553013,sender present,793.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer9-18,peer9,peer8,1795727548021,1795727553013,sender present,806.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer3-5,peer3,peer4,1795727526114,1795727530492,sender present,957.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer3-9,peer3,peer8,1795727530072,1795727553013,sender present,741.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer3-11,peer3,peer8,1795727542432,1795727553013,sender present,797.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer3-12,peer3,peer5,1795727546592,1795727552062,sender present,623.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer3-14,peer3,peer9,1795727559424,1795727560688,sender present,1250.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer0-2,peer0,peer4,1795727520554,1795727530492,sender away,938.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer6-1,peer6,peer0,1795727528486,1795727560688,sender present,962.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer6-2,peer6,peer8,1795727531839,1795727553013,sender present,1979.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer6-3,peer6,peer9,1795727532961,1795727533619,sender present,706.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer6-8,peer6,peer8,1795727540423,1795727553013,sender present,789.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer6-11,peer6,peer4,1795727547124,1795727558693,sender present,836.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer6-12,peer6,peer8,1795727547978,1795727553013,sender present,801.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer6-16,peer6,peer4,1795727554160,1795727558693,sender present,941.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer7-16,peer7,peer5,1795727545435,1795727552062,sender present,615.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer7-17,peer7,peer0,1795727546427,1795727560688,sender present,1128.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer7-20,peer7,peer4,1795727552419,1795727558693,sender present,923.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer7-25,peer7,peer4,1795727556694,1795727558693,sender present,1009.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer7-27,peer7,peer0,1795727560430,1795727560688,sender present,1254.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer4-11,peer4,peer0,1795727538000,1795727560688,sender present,1108.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer2-7,peer2,peer8,1795727535896,1795727553013,sender present,755.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer2-8,peer2,peer0,1795727537345,1795727560688,sender present,1062.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer2-12,peer2,peer5,1795727548593,1795727552062,sender present,630.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer2-13,peer2,peer4,1795727548737,1795727558693,sender present,868.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer2-14,peer2,peer0,1795727550035,1795727560688,sender present,1184.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer2-17,peer2,peer4,1795727554959,1795727558693,sender present,972.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer2-21,peer2,peer9,1795727556873,1795727560688,sender present,1181.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer1-7,peer1,peer4,1795727525111,1795727530492,sender present,946.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer1-10,peer1,peer9,1795727532916,1795727533619,sender present,695.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer1-13,peer1,peer8,1795727535924,1795727553013,sender present,760.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer1-18,peer1,peer0,1795727543976,1795727560688,sender present,979.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer1-19,peer1,peer0,1795727544397,1795727560688,sender present,1080.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer8-5,peer8,peer4,1795727525333,1795727530492,sender away,951.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer8-17,peer8,peer4,1795727556782,1795727558693,sender present,862.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer8-18,peer8,peer9,1795727559270,1795727560688,sender present,1223.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer5-0,peer5,peer4,1795727516901,1795727530492,sender present,892.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer5-6,peer5,peer8,1795727534437,1795727553013,sender present,750.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer5-8,peer5,peer8,1795727536369,1795727553013,sender present,764.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer5-11,peer5,peer8,1795727537415,1795727553013,sender present,768.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer5-12,peer5,peer8,1795727538402,1795727553013,sender present,784.0,P2P k=3
+p2p_k3_loss0_T2_churn30,5,p2p,3,30.0,5-peer5-28,peer5,peer0,1795727557865,1795727560688,sender present,1308.0,P2P k=3
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer9-14,peer9,peer6,1795729001701,1795729015303,sender present,5774.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer9-15,peer9,peer7,1795729002535,1795729005320,sender present,727.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer9-16,peer9,peer6,1795729003434,1795729015303,sender present,5955.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer9-17,peer9,peer0,1795729008144,1795729015303,sender present,4882.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer6-4,peer6,peer2,1795728982260,1795728985251,sender present,976.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer7-13,peer7,peer6,1795729006263,1795729015303,sender present,6028.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer7-14,peer7,peer6,1795729006409,1795729015303,sender present,6223.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer7-17,peer7,peer0,1795729015297,1795729015303,sender present,5286.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer2-19,peer2,peer6,1795729000642,1795729015303,sender present,5718.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer2-23,peer2,peer3,1795729007144,1795729013901,sender present,4816.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer2-25,peer2,peer0,1795729014415,1795729015303,sender present,4902.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer2-26,peer2,peer0,1795729014522,1795729015303,sender present,5039.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer1-17,peer1,peer0,1795729001847,1795729015303,sender present,4752.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer1-19,peer1,peer3,1795729003388,1795729013901,sender present,4549.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer1-20,peer1,peer7,1795729004128,1795729005320,sender present,787.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer1-22,peer1,peer6,1795729005059,1795729015303,sender present,6138.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer1-23,peer1,peer6,1795729011046,1795729015303,sender present,6493.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer8-17,peer8,peer6,1795728998417,1795729015303,sender present,5309.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer8-18,peer8,peer6,1795728999226,1795729015303,sender present,5505.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer8-20,peer8,peer6,1795729009457,1795729015303,sender present,6323.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer8-21,peer8,peer6,1795729015105,1795729015303,sender present,6633.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer5-9,peer5,peer6,1795728996591,1795729015303,sender present,5023.0,P2P k=8
+p2p_k8_loss0_T2_churn120,1,p2p,8,120.0,1-peer5-16,peer5,peer3,1795729012969,1795729013901,sender present,5093.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer9-5,peer9,peer1,1795724656714,1795724669596,sender present,873.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer9-17,peer9,peer1,1795724668417,1795724669596,sender present,1073.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer3-10,peer3,peer1,1795724660815,1795724669596,sender present,1004.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer3-14,peer3,peer1,1795724668538,1795724669596,sender present,1096.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer3-18,peer3,peer6,1795724683037,1795724687289,sender present,1433.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer3-21,peer3,peer7,1795724689966,1795724692314,sender present,2415.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer0-1,peer0,peer1,1795724651902,1795724669596,sender present,819.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer6-12,peer6,peer1,1795724692085,1795724693213,sender present,1688.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer7-7,peer7,peer1,1795724665204,1795724669596,sender present,1054.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer4-3,peer4,peer1,1795724659325,1795724669596,sender present,938.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer4-4,peer4,peer1,1795724662639,1795724669596,sender present,1025.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer2-4,peer2,peer1,1795724659776,1795724669596,sender present,951.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer2-20,peer2,peer7,1795724690926,1795724692314,sender present,2444.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer2-22,peer2,peer1,1795724692131,1795724693213,sender present,1723.0,P2P k=8
+p2p_k8_loss0_T2_churn120,2,p2p,8,120.0,2-peer8-23,peer8,peer6,1795724686679,1795724687289,sender present,1486.0,P2P k=8
+p2p_k8_loss0_T2_churn120,3,p2p,8,120.0,3-peer9-17,peer9,peer5,1795725604081,1795725607615,sender present,3080.0,P2P k=8
+p2p_k8_loss0_T2_churn120,3,p2p,8,120.0,3-peer9-18,peer9,peer5,1795725605418,1795725607615,sender present,3138.0,P2P k=8
+p2p_k8_loss0_T2_churn120,3,p2p,8,120.0,3-peer0-34,peer0,peer5,1795725606181,1795725607615,sender present,3156.0,P2P k=8
+p2p_k8_loss0_T2_churn120,3,p2p,8,120.0,3-peer6-10,peer6,peer1,1795725581282,1795725583765,sender present,762.0,P2P k=8
+p2p_k8_loss0_T2_churn120,3,p2p,8,120.0,3-peer6-13,peer6,peer2,1795725587717,1795725590053,sender present,724.0,P2P k=8
+p2p_k8_loss0_T2_churn120,3,p2p,8,120.0,3-peer4-10,peer4,peer5,1795725600280,1795725607615,sender present,2982.0,P2P k=8
+p2p_k8_loss0_T2_churn120,3,p2p,8,120.0,3-peer4-16,peer4,peer5,1795725605087,1795725607615,sender present,3107.0,P2P k=8
+p2p_k8_loss0_T2_churn120,3,p2p,8,120.0,3-peer8-10,peer8,peer1,1795725582945,1795725583765,sender present,808.0,P2P k=8
+p2p_k8_loss0_T2_churn120,3,p2p,8,120.0,3-peer8-14,peer8,peer2,1795725588837,1795725590053,sender present,835.0,P2P k=8
+p2p_k8_loss0_T2_churn120,3,p2p,8,120.0,3-peer8-19,peer8,peer5,1795725594562,1795725607615,sender present,2935.0,P2P k=8
+p2p_k8_loss0_T2_churn120,3,p2p,8,120.0,3-peer8-25,peer8,peer5,1795725603146,1795725607615,sender present,3052.0,P2P k=8
+p2p_k8_loss0_T2_churn120,4,p2p,8,120.0,4-peer9-27,peer9,peer3,1795726519919,1795726521962,sender present,796.0,P2P k=8
+p2p_k8_loss0_T2_churn120,4,p2p,8,120.0,4-peer3-5,peer3,peer6,1795726492305,1795726498927,sender present,803.0,P2P k=8
+p2p_k8_loss0_T2_churn120,4,p2p,8,120.0,4-peer3-6,peer3,peer6,1795726493620,1795726498927,sender present,879.0,P2P k=8
+p2p_k8_loss0_T2_churn120,4,p2p,8,120.0,4-peer4-8,peer4,peer6,1795726494773,1795726498927,sender present,929.0,P2P k=8
+p2p_k8_loss0_T2_churn120,4,p2p,8,120.0,4-peer4-9,peer4,peer6,1795726495304,1795726498927,sender present,981.0,P2P k=8
+p2p_k8_loss0_T2_churn120,4,p2p,8,120.0,4-peer1-7,peer1,peer6,1795726490981,1795726498927,sender present,757.0,P2P k=8
+p2p_k8_loss0_T2_churn120,4,p2p,8,120.0,4-peer1-8,peer1,peer6,1795726492362,1795726498927,sender present,848.0,P2P k=8
+p2p_k8_loss0_T2_churn120,4,p2p,8,120.0,4-peer8-10,peer8,peer6,1795726495130,1795726498927,sender present,958.0,P2P k=8
+p2p_k8_loss0_T2_churn120,5,p2p,8,120.0,5-peer9-0,peer9,peer6,1795727393391,1795727406388,sender present,2425.0,P2P k=8
+p2p_k8_loss0_T2_churn120,5,p2p,8,120.0,5-peer9-3,peer9,peer6,1795727397371,1795727406388,sender present,2906.0,P2P k=8
+p2p_k8_loss0_T2_churn120,5,p2p,8,120.0,5-peer0-7,peer0,peer6,1795727402987,1795727406388,sender present,3518.0,P2P k=8
+p2p_k8_loss0_T2_churn120,5,p2p,8,120.0,5-peer0-10,peer0,peer6,1795727406183,1795727406388,sender present,3608.0,P2P k=8
+p2p_k8_loss0_T2_churn120,5,p2p,8,120.0,5-peer2-1,peer2,peer6,1795727393221,1795727406388,sender present,2258.0,P2P k=8
+p2p_k8_loss0_T2_churn120,5,p2p,8,120.0,5-peer8-0,peer8,peer6,1795727392282,1795727406388,sender present,2080.0,P2P k=8
+p2p_k8_loss0_T2_churn120,5,p2p,8,120.0,5-peer8-3,peer8,peer6,1795727397162,1795727406388,sender present,2730.0,P2P k=8
+p2p_k8_loss0_T2_churn120,5,p2p,8,120.0,5-peer8-4,peer8,peer6,1795727400336,1795727406388,sender present,3126.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer9-7,peer9,peer6,1795728985854,1795728987758,sender present,657.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer9-12,peer9,peer8,1795728995831,1795729000487,sender present,835.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer9-14,peer9,peer6,1795729001862,1795729015467,sender present,5168.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer3-8,peer3,peer4,1795728996329,1795729003491,sender present,812.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer3-9,peer3,peer4,1795728996692,1795729003491,sender present,822.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer3-10,peer3,peer8,1795728997453,1795729000487,sender present,853.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer3-12,peer3,peer1,1795729007200,1795729010066,sender present,738.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer6-3,peer6,peer3,1795728981281,1795728992913,sender present,1002.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer6-5,peer6,peer8,1795728983316,1795729000487,sender away,713.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer6-13,peer6,peer0,1795728995249,1795729015462,sender away,5043.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer7-8,peer7,peer4,1795728985089,1795729003491,sender away,747.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer7-10,peer7,peer4,1795728986816,1795729003491,sender away,763.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer7-16,peer7,peer9,1795729014276,1795729015467,sender present,5851.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer7-17,peer7,peer0,1795729015460,1795729015462,sender present,5524.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-4,peer2,peer0,1795728978879,1795729015462,sender present,4562.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-5,peer2,peer4,1795728982454,1795729003491,sender present,726.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-7,peer2,peer4,1795728983230,1795729003491,sender present,735.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-8,peer2,peer0,1795728983683,1795729015462,sender present,4861.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-9,peer2,peer0,1795728984674,1795729015462,sender present,4978.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-10,peer2,peer8,1795728985557,1795729000487,sender present,755.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-12,peer2,peer4,1795728989245,1795729003491,sender present,770.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-14,peer2,peer3,1795728990998,1795728992913,sender present,1041.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-15,peer2,peer4,1795728995356,1795729003491,sender present,782.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-17,peer2,peer8,1795728997484,1795729000487,sender present,875.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-19,peer2,peer6,1795729000801,1795729015467,sender present,5943.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-25,peer2,peer0,1795729014574,1795729015462,sender present,5420.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer2-26,peer2,peer0,1795729014681,1795729015462,sender present,5469.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer1-4,peer1,peer4,1795728977208,1795729003491,sender present,692.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer1-12,peer1,peer0,1795728991597,1795729015462,sender present,5032.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer1-13,peer1,peer8,1795728992876,1795729000487,sender present,761.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer1-15,peer1,peer8,1795728995679,1795729000487,sender present,786.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer1-16,peer1,peer4,1795728999150,1795729003491,sender present,835.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer1-17,peer1,peer0,1795729001996,1795729015462,sender present,5188.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer1-18,peer1,peer4,1795729003398,1795729003491,sender present,751.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer1-20,peer1,peer7,1795729004286,1795729006606,sender present,764.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer1-21,peer1,peer9,1795729004307,1795729015467,sender present,5001.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer1-22,peer1,peer6,1795729005219,1795729015467,sender present,4985.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer1-23,peer1,peer6,1795729011205,1795729015467,sender present,5175.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer8-4,peer8,peer3,1795728979245,1795728992913,sender away,929.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer8-6,peer8,peer0,1795728981828,1795729015462,sender present,4752.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer8-20,peer8,peer6,1795729009616,1795729015467,sender present,5681.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer8-21,peer8,peer6,1795729015264,1795729015467,sender present,6132.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer5-6,peer5,peer3,1795728989455,1795728992913,sender present,1010.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer5-8,peer5,peer4,1795728995713,1795729003491,sender present,796.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer5-11,peer5,peer0,1795728999298,1795729015462,sender present,5080.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer5-13,peer5,peer4,1795729001062,1795729003491,sender present,744.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer5-15,peer5,peer9,1795729010742,1795729015467,sender present,5246.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer5-16,peer5,peer3,1795729013128,1795729015462,sender present,5236.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer5-17,peer5,peer9,1795729013319,1795729015467,sender present,5599.0,P2P k=8
+p2p_k8_loss0_T2_churn30,1,p2p,8,30.0,1-peer5-19,peer5,peer3,1795729014881,1795729015462,sender present,5583.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer9-5,peer9,peer1,1795724832246,1795724844076,sender away,744.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer9-9,peer9,peer4,1795724836496,1795724838159,sender away,824.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer9-22,peer9,peer5,1795724855261,1795724868760,sender present,5458.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer9-26,peer9,peer5,1795724863016,1795724868760,sender present,5605.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer3-9,peer3,peer7,1795724835225,1795724868760,sender present,4896.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer3-10,peer3,peer1,1795724836351,1795724844076,sender present,771.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer3-14,peer3,peer1,1795724844037,1795724844076,sender present,783.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer0-1,peer0,peer1,1795724827435,1795724844076,sender present,732.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer0-7,peer0,peer4,1795724835077,1795724838159,sender present,775.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer0-10,peer0,peer9,1795724841528,1795724849781,sender present,710.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer0-12,peer0,peer9,1795724848604,1795724849781,sender present,775.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer0-14,peer0,peer1,1795724854811,1795724868748,sender present,5109.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer0-17,peer0,peer3,1795724863685,1795724868748,sender present,5700.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer6-3,peer6,peer4,1795724835620,1795724838159,sender present,793.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer6-5,peer6,peer7,1795724845467,1795724868760,sender present,4680.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer6-6,peer6,peer9,1795724845765,1795724849781,sender present,767.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer6-7,peer6,peer7,1795724847993,1795724868760,sender present,5010.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer6-9,peer6,peer5,1795724859980,1795724868760,sender present,5523.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer6-12,peer6,peer1,1795724867615,1795724868748,sender present,5173.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer4-6,peer4,peer7,1795724844593,1795724868760,sender present,4460.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer4-13,peer4,peer3,1795724859367,1795724868748,sender present,5458.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer4-14,peer4,peer8,1795724860060,1795724860097,sender present,669.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-2,peer2,peer8,1795724832804,1795724840762,sender present,930.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-3,peer2,peer7,1795724832907,1795724868760,sender present,4637.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-4,peer2,peer1,1795724835311,1795724844076,sender present,758.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-6,peer2,peer9,1795724843473,1795724849781,sender present,761.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-9,peer2,peer7,1795724849277,1795724868760,sender present,5202.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-10,peer2,peer1,1795724853163,1795724868748,sender present,4984.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-11,peer2,peer5,1795724853881,1795724868760,sender present,5260.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-12,peer2,peer1,1795724855065,1795724868748,sender present,5124.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-15,peer2,peer7,1795724858285,1795724868760,sender present,6066.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-16,peer2,peer3,1795724858973,1795724868748,sender present,5210.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-17,peer2,peer1,1795724861036,1795724868748,sender present,5140.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-20,peer2,peer7,1795724866461,1795724868760,sender present,5486.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-22,peer2,peer1,1795724867676,1795724868748,sender present,5211.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer2-23,peer2,peer3,1795724868116,1795724868748,sender present,6136.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer8-1,peer8,peer1,1795724825056,1795724844076,sender present,705.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer8-9,peer8,peer9,1795724842209,1795724849781,sender present,754.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer8-11,peer8,peer7,1795724845614,1795724868760,sender present,4821.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer8-14,peer8,peer5,1795724851847,1795724868760,sender present,5135.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer8-24,peer8,peer3,1795724863635,1795724868748,sender present,5586.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer8-28,peer8,peer3,1795724867714,1795724868748,sender present,5995.0,P2P k=8
+p2p_k8_loss0_T2_churn30,2,p2p,8,30.0,2-peer5-0,peer5,peer1,1795724824802,1795724844076,sender present,687.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer9-15,peer9,peer4,1795725750459,1795725760959,sender away,3065.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer0-5,peer0,peer2,1795725723546,1795725725063,sender present,671.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer0-19,peer0,peer3,1795725737682,1795725760959,sender present,3314.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer0-36,peer0,peer7,1795725760855,1795725760963,sender present,3005.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer6-15,peer6,peer3,1795725747471,1795725760959,sender present,3542.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer6-17,peer6,peer3,1795725749514,1795725760959,sender present,3641.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer6-19,peer6,peer4,1795725750215,1795725760959,sender present,2950.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer6-21,peer6,peer4,1795725752612,1795725760959,sender present,3130.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer7-7,peer7,peer3,1795725727780,1795725760959,sender away,2981.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer7-11,peer7,peer3,1795725736135,1795725760959,sender away,3163.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer7-17,peer7,peer3,1795725752336,1795725760959,sender away,3785.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer7-20,peer7,peer6,1795725754186,1795725755895,sender away,732.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer4-3,peer4,peer3,1795725727531,1795725760959,sender present,2940.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer2-4,peer2,peer3,1795725733297,1795725760959,sender present,3060.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer2-9,peer2,peer3,1795725744670,1795725760959,sender present,3432.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer2-11,peer2,peer3,1795725749875,1795725760959,sender present,3725.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer1-15,peer1,peer3,1795725735101,1795725760959,sender present,3132.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer1-19,peer1,peer7,1795725744174,1795725748250,sender present,773.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer1-25,peer1,peer7,1795725756347,1795725760963,sender present,2935.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer1-26,peer1,peer4,1795725758246,1795725760959,sender present,3152.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer1-28,peer1,peer7,1795725760079,1795725760963,sender present,2977.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer8-6,peer8,peer2,1795725724694,1795725725063,sender present,718.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer8-12,peer8,peer3,1795725740934,1795725760959,sender present,3407.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer8-16,peer8,peer3,1795725745126,1795725760959,sender present,3467.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer8-17,peer8,peer4,1795725747278,1795725760959,sender present,2877.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer8-18,peer8,peer7,1795725747420,1795725748250,sender present,839.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer5-7,peer5,peer3,1795725738646,1795725760959,sender present,3335.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer5-9,peer5,peer7,1795725747042,1795725748250,sender present,815.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer5-10,peer5,peer7,1795725747913,1795725748250,sender present,852.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer5-12,peer5,peer7,1795725756277,1795725760963,sender present,2862.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer5-14,peer5,peer4,1795725760537,1795725760959,sender present,3198.0,P2P k=8
+p2p_k8_loss0_T2_churn30,3,p2p,8,30.0,3-peer5-15,peer5,peer2,1795725760565,1795725760956,sender present,2417.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer9-7,peer9,peer4,1795726635542,1795726640720,sender present,683.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer9-8,peer9,peer4,1795726640591,1795726640720,sender present,741.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer9-11,peer9,peer2,1795726651265,1795726652780,sender present,1262.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer9-12,peer9,peer3,1795726651852,1795726652602,sender present,1476.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer9-18,peer9,peer8,1795726658282,1795726665257,sender present,894.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer9-21,peer9,peer8,1795726660744,1795726665257,sender present,1041.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer9-22,peer9,peer6,1795726662448,1795726665582,sender present,1161.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer9-25,peer9,peer5,1795726665476,1795726671334,sender present,5575.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer9-27,peer9,peer3,1795726669534,1795726671580,sender present,5226.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer3-2,peer3,peer2,1795726633619,1795726638689,sender away,863.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer3-12,peer3,peer4,1795726665402,1795726671582,sender present,6238.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer3-14,peer3,peer5,1795726668704,1795726671334,sender away,4924.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer0-3,peer0,peer5,1795726633504,1795726649945,sender present,2488.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer0-6,peer0,peer2,1795726636441,1795726638689,sender present,889.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer0-9,peer0,peer6,1795726649185,1795726665582,sender present,1127.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer0-15,peer0,peer5,1795726662146,1795726671334,sender present,5091.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer0-19,peer0,peer1,1795726666651,1795726668200,sender present,1077.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer0-20,peer0,peer7,1795726668790,1795726671582,sender present,5184.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer6-2,peer6,peer2,1795726633973,1795726638689,sender present,884.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer6-19,peer6,peer1,1795726668006,1795726668200,sender present,1139.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer6-22,peer6,peer5,1795726670604,1795726671334,sender present,5744.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer7-5,peer7,peer5,1795726634261,1795726649945,sender present,2544.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer7-7,peer7,peer5,1795726635785,1795726649945,sender present,2581.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer7-9,peer7,peer2,1795726637131,1795726638689,sender present,905.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer7-10,peer7,peer4,1795726638203,1795726640720,sender present,718.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer7-12,peer7,peer1,1795726644528,1795726647506,sender present,735.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer7-15,peer7,peer6,1795726652321,1795726665582,sender present,1177.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer7-17,peer7,peer0,1795726654624,1795726656776,sender present,735.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer7-19,peer7,peer4,1795726659201,1795726671582,sender present,5438.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer7-21,peer7,peer6,1795726659836,1795726665582,sender present,1150.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer4-8,peer4,peer6,1795726644390,1795726665582,sender away,1046.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer4-9,peer4,peer6,1795726644919,1795726665582,sender away,1084.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer4-10,peer4,peer3,1795726645024,1795726652602,sender present,1442.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer2-17,peer2,peer0,1795726655436,1795726656776,sender present,759.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer2-19,peer2,peer4,1795726661828,1795726671582,sender present,5953.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer2-20,peer2,peer8,1795726663558,1795726665257,sender present,1115.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer2-22,peer2,peer1,1795726666291,1795726668200,sender present,1103.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer1-4,peer1,peer2,1795726636330,1795726638689,sender away,898.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer1-11,peer1,peer2,1795726648581,1795726652780,sender present,1211.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer1-12,peer1,peer3,1795726651844,1795726652602,sender present,1464.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer1-13,peer1,peer3,1795726652342,1795726652602,sender present,1493.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer1-19,peer1,peer7,1795726671242,1795726671582,sender present,5529.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer8-6,peer8,peer1,1795726637890,1795726647506,sender present,717.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer8-7,peer8,peer4,1795726639163,1795726640720,sender present,733.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer8-10,peer8,peer6,1795726644747,1795726665582,sender present,1066.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer8-11,peer8,peer2,1795726649308,1795726652780,sender present,1249.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer8-12,peer8,peer6,1795726650196,1795726665582,sender present,1148.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer8-23,peer8,peer1,1795726667783,1795726668200,sender present,1120.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer8-24,peer8,peer5,1795726669160,1795726671334,sender present,5537.0,P2P k=8
+p2p_k8_loss0_T2_churn30,4,p2p,8,30.0,4-peer5-16,peer5,peer6,1795726657966,1795726665582,sender away,1120.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer9-5,peer9,peer4,1795727530996,1795727535301,sender present,966.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer9-16,peer9,peer8,1795727546815,1795727557822,sender present,835.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer9-18,peer9,peer8,1795727552818,1795727557822,sender present,880.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer3-5,peer3,peer4,1795727530916,1795727535301,sender present,934.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer3-9,peer3,peer8,1795727534882,1795727557822,sender present,678.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer3-11,peer3,peer8,1795727547242,1795727557822,sender present,854.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer3-12,peer3,peer5,1795727551374,1795727556871,sender present,731.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer3-14,peer3,peer9,1795727564234,1795727565497,sender present,1118.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer0-2,peer0,peer4,1795727525380,1795727535301,sender away,877.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer6-1,peer6,peer0,1795727533292,1795727565497,sender present,1083.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer6-2,peer6,peer8,1795727536648,1795727557822,sender present,726.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer6-3,peer6,peer9,1795727537772,1795727538428,sender present,1094.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer6-8,peer6,peer8,1795727545222,1795727557822,sender present,827.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer6-11,peer6,peer4,1795727551933,1795727563502,sender present,809.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer6-12,peer6,peer8,1795727552786,1795727557822,sender present,864.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer6-16,peer6,peer4,1795727558970,1795727563502,sender present,888.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer7-16,peer7,peer5,1795727550242,1795727556871,sender present,716.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer7-17,peer7,peer0,1795727551236,1795727565497,sender present,1224.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer7-20,peer7,peer4,1795727557228,1795727563502,sender present,880.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer7-25,peer7,peer4,1795727561504,1795727563502,sender present,912.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer7-27,peer7,peer0,1795727565238,1795727565497,sender present,1227.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer4-11,peer4,peer0,1795727542812,1795727565497,sender present,1156.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer2-7,peer2,peer8,1795727540702,1795727557822,sender present,768.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer2-8,peer2,peer0,1795727542155,1795727565497,sender present,1146.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer2-12,peer2,peer5,1795727553400,1795727556871,sender present,735.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer2-13,peer2,peer4,1795727553546,1795727563502,sender present,870.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer2-14,peer2,peer0,1795727554843,1795727565497,sender present,1243.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer2-17,peer2,peer4,1795727559764,1795727563502,sender present,899.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer2-21,peer2,peer9,1795727561682,1795727565497,sender present,1051.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer1-7,peer1,peer4,1795727529920,1795727535301,sender present,892.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer1-10,peer1,peer9,1795727537724,1795727538428,sender present,1042.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer1-13,peer1,peer8,1795727540731,1795727557822,sender present,782.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer1-18,peer1,peer0,1795727548789,1795727565497,sender present,1167.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer1-19,peer1,peer0,1795727549206,1795727565497,sender present,1184.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer8-5,peer8,peer4,1795727530140,1795727535301,sender away,922.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer8-17,peer8,peer4,1795727561599,1795727563502,sender present,923.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer8-18,peer8,peer9,1795727564075,1795727565497,sender present,1091.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer5-0,peer5,peer4,1795727521710,1795727535301,sender present,837.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer5-6,peer5,peer8,1795727539247,1795727557822,sender present,757.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer5-8,peer5,peer8,1795727541178,1795727557822,sender present,791.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer5-11,peer5,peer8,1795727542224,1795727557822,sender present,805.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer5-12,peer5,peer8,1795727543192,1795727557822,sender present,818.0,P2P k=8
+p2p_k8_loss0_T2_churn30,5,p2p,8,30.0,5-peer5-28,peer5,peer0,1795727562673,1795727565497,sender present,1195.0,P2P k=8

@@ -1,0 +1,5 @@
+{"t": 1795726991296, "ev": "stop", "target": "peer0", "at_s": 20}
+{"t": 1795726991296, "ev": "stop_done", "target": "peer0"}
+{"t": 1795727021296, "ev": "start", "target": "peer0", "at_s": 50.0}
+{"t": 1795727021296, "ev": "start_done", "target": "peer0"}
+{"t": 1795727051296, "ev": "deadline"}

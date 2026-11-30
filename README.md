@@ -1,0 +1,92 @@
+# csc466-project
+
+CSC 466 (Overlay and Peer-to-Peer Networking, UVic, Fall 2026) term project by Sahil Sanghvi:
+**Resilient Peer-to-Peer Messaging and Location Sharing Under Churn and Network Partitions.**
+
+Research question: how well does a P2P messaging and location sharing system deliver messages and
+fresh location data under churn, packet loss and partitions, and what does it cost compared with a
+client-server design?
+
+Implementation, testbed, analysis and experiment runs were produced with Claude (Anthropic) in an AI-assisted session on 2026-11-26, directed by Sahil. Sahil is reviewing the code and re-running experiments before submission.
+
+This repo holds the implementation, testbed, analysis and results. Project website and logbook:
+https://csc466.sahilmitsanghvi.com
+
+| Path | What |
+|---|---|
+| `p2p/` | Headless js-libp2p peer: E2E chat, k-custodian store-and-forward, GossipSub location sharing |
+| `baseline/` | Client-server version of the same app (WebSocket relay server + clients) |
+| `testbed/` | Docker image, one-run orchestrator (`run.py`) and experiment matrix (`sweep.py`) |
+| `analysis/` | `parse.py` (logs to CSV) and `plots.py` (CSV to PNG) |
+| `results/` | Raw logs, CSVs, plots and `results/README.md` (parameters, environment, headline numbers) |
+
+## Architecture
+
+```mermaid
+flowchart LR
+  subgraph P2P["P2P system (one Docker container per peer)"]
+    A[peer A] -- "/csc466/chat/1.0.0<br/>nacl.box ciphertext + ack" --> B[peer B]
+    A -- "store (B offline)" --> C1[custodian 1]
+    A -- "store" --> C2[custodian k]
+    C1 -. "push when B is back" .-> B
+    A <-- "GossipSub topic loc/friends<br/>secretbox + rotating id" --> M((mesh))
+    M <--> B
+  end
+  subgraph CS["Client-server baseline"]
+    a[client A] -- "WebSocket" --> S[(server<br/>queue + fan-out)]
+    S -- "push / queued until ack" --> b[client B]
+  end
+```
+
+Text version:
+
+```
+ P2P peer (Node.js, js-libp2p 3)                       Baseline
+ +------------------------------------------+          +-----------+      +-----------+
+ | workload (seeded sends, synthetic walk)  |          | client.js | <--> | server.js |
+ | crypto: nacl.box (DM), secretbox (loc)   |          | same      |  WS  | queue for |
+ | chat protocol + outbox + custodian store |          | workload  |      | offline,  |
+ | GossipSub loc/friends (StrictNoSign)     |          | + outbox  |      | fan-out   |
+ | TCP + Noise + Yamux                      |          +-----------+      +-----------+
+ | JSON-lines log + eth0 byte counters      |
+ +------------------------------------------+
+```
+
+Store-and-forward: if the direct stream to the recipient fails, the sender keeps the message in its
+own persistent outbox (k = 0, "outbox only", stops here) and stores copies on the k peers whose SHA-256(peer ID) is closest by XOR to the
+recipient's. Every holder retries every 2 s and as soon as the recipient connects. The recipient
+dedupes by message id. Custodians see only ciphertext plus from, to and id.
+
+## Running the testbed
+
+Requirements: Docker, Node 22, Python 3 with pandas and matplotlib.
+
+```bash
+# 1. peer dependencies (installed on the host, copied into the image)
+(cd p2p && npm ci) && (cd baseline && npm ci)
+
+# 2. base image. Docker Hub was not reachable on the experiment machine, so the base
+#    image is built with debootstrap (needs root). With Docker Hub you can instead
+#    change testbed/Dockerfile to FROM node:22-slim plus apt-get install iproute2 iptables.
+sudo testbed/build-base-image.sh
+docker build -t csc466-node:latest -f testbed/Dockerfile .
+
+# 3. one run, or the whole matrix
+python3 testbed/run.py --exp E2 --system p2p --k 3 --churn-on 30 --seed 1
+python3 testbed/sweep.py --seeds 1-5 --slots 3
+```
+
+Fault injection: tc netem is not available on the experiment machine (`CONFIG_NET_SCH_NETEM` is
+not set in its kernel), so random packet loss uses `iptables -m statistic --mode random` on each
+container's eth0 ingress and no extra delay is added. Partitions are iptables DROP rules between
+the two halves of the network. Churn is `docker stop` / `docker start` with exponential on/off
+times. On a normal Linux host the same testbed could use netem for delay and jitter.
+
+## Reproducing the plots
+
+```bash
+python3 analysis/parse.py   # results/raw -> results/csv/runs.csv, messages.csv
+python3 analysis/plots.py   # results/csv -> results/plots/*.png, results/csv/summary_*.csv
+python3 analysis/custodian_case.py  # E2: sender offline at recipient return, paired-by-seed k
+python3 analysis/headline.py        # every headline number -> results/csv/headline.json + results/README.md
+```

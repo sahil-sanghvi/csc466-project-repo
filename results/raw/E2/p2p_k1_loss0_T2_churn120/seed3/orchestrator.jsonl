@@ -1,0 +1,13 @@
+{"t": 1795725552789, "ev": "stop", "target": "peer1", "at_s": 33.15}
+{"t": 1795725552789, "ev": "stop_done", "target": "peer1"}
+{"t": 1795725555789, "ev": "start", "target": "peer1", "at_s": 36.15}
+{"t": 1795725555789, "ev": "start_done", "target": "peer1"}
+{"t": 1795725559077, "ev": "stop", "target": "peer2", "at_s": 39.44}
+{"t": 1795725559077, "ev": "stop_done", "target": "peer2"}
+{"t": 1795725562077, "ev": "start", "target": "peer2", "at_s": 42.44}
+{"t": 1795725562077, "ev": "start_done", "target": "peer2"}
+{"t": 1795725566274, "ev": "stop", "target": "peer5", "at_s": 46.64}
+{"t": 1795725566275, "ev": "stop_done", "target": "peer5"}
+{"t": 1795725579639, "ev": "start", "target": "peer5", "at_s": 60}
+{"t": 1795725579642, "ev": "start_done", "target": "peer5"}
+{"t": 1795725599639, "ev": "deadline"}

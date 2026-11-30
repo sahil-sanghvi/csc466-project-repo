@@ -1,0 +1,169 @@
+{
+ "exp": "E2",
+ "system": "baseline",
+ "seed": 3,
+ "n": 10,
+ "k": 3,
+ "loss": 0,
+ "loc_interval": 2,
+ "msg_interval": 2,
+ "churn_on": 30.0,
+ "churn_off": 15,
+ "partition": 0,
+ "central_fault": 0,
+ "warmup": 15,
+ "measure": 45,
+ "drain": 20,
+ "fault_at": 5,
+ "out": "/home/claude/csc466-project-website/results/raw",
+ "slot": 2,
+ "config": "baseline_loss0_T2_churn30",
+ "run_start_ms": 1795725725469,
+ "drain_effective": 20,
+ "send_start_ms": 1795725740469,
+ "send_end_ms": 1795725785469,
+ "deadline_ms": 1795725805469,
+ "schedule": [
+  [
+   19.537547241568497,
+   "stop",
+   "peer1"
+  ],
+  [
+   21.109554379830612,
+   "stop",
+   "peer2"
+  ],
+  [
+   22.537547241568497,
+   "start",
+   "peer1"
+  ],
+  [
+   22.908870026743127,
+   "stop",
+   "peer3"
+  ],
+  [
+   24.109554379830612,
+   "start",
+   "peer2"
+  ],
+  [
+   41.71545996364908,
+   "stop",
+   "peer7"
+  ],
+  [
+   42.57451616096449,
+   "stop",
+   "peer4"
+  ],
+  [
+   47.29623129625798,
+   "start",
+   "peer7"
+  ],
+  [
+   51.94185972208759,
+   "stop",
+   "peer6"
+  ],
+  [
+   53.62278163944019,
+   "stop",
+   "peer7"
+  ],
+  [
+   54.94185972208759,
+   "start",
+   "peer6"
+  ],
+  [
+   55.72628674338236,
+   "stop",
+   "peer2"
+  ],
+  [
+   59.61025613613733,
+   "stop",
+   "peer9"
+  ],
+  [
+   60,
+   "start",
+   "peer2"
+  ],
+  [
+   60,
+   "start",
+   "peer3"
+  ],
+  [
+   60,
+   "start",
+   "peer4"
+  ],
+  [
+   60,
+   "start",
+   "peer7"
+  ],
+  [
+   60,
+   "start",
+   "peer9"
+  ]
+ ],
+ "loss_method": "iptables statistic random drop on eth0 ingress (netem unavailable)",
+ "kernel": "6.18.44-fc-v880",
+ "image_id": "sha256:18605e9da4af4a31d1d4dafb38f69252e07fc191add82248cdfaaac729f2a10b",
+ "docker_stats_mid": [
+  "s3-peer9 1.08% 22.7MiB / 7.836GiB",
+  "s3-peer8 0.79% 22.49MiB / 7.836GiB",
+  "s3-peer7 0.49% 18.24MiB / 7.836GiB",
+  "s3-peer6 0.47% 20.57MiB / 7.836GiB",
+  "s3-peer5 0.48% 24.54MiB / 7.836GiB",
+  "s3-peer4 0.60% 25.02MiB / 7.836GiB",
+  "s3-peer3 0.28% 22.25MiB / 7.836GiB",
+  "s3-peer1 0.44% 24.35MiB / 7.836GiB",
+  "s3-peer0 0.43% 25.86MiB / 7.836GiB",
+  "s3-server 1.13% 20.64MiB / 7.836GiB",
+  "s2-peer9 0.29% 24.64MiB / 7.836GiB",
+  "s2-peer8 0.48% 24.12MiB / 7.836GiB",
+  "s2-peer7 0.30% 24.47MiB / 7.836GiB",
+  "s2-peer6 0.52% 23.84MiB / 7.836GiB",
+  "s2-peer5 0.30% 22.04MiB / 7.836GiB",
+  "s2-peer4 0.30% 23.67MiB / 7.836GiB",
+  "s2-peer2 0.68% 25.08MiB / 7.836GiB",
+  "s2-peer1 0.30% 25.55MiB / 7.836GiB",
+  "s2-peer0 0.54% 19.43MiB / 7.836GiB",
+  "s2-server 0.85% 20.41MiB / 7.836GiB",
+  "s0-peer9 7.75% 52.83MiB / 7.836GiB",
+  "s0-peer8 10.50% 60.76MiB / 7.836GiB",
+  "s0-peer7 13.80% 64.12MiB / 7.836GiB",
+  "s0-peer6 10.30% 53.65MiB / 7.836GiB",
+  "s0-peer5 0.89% 64.65MiB / 7.836GiB",
+  "s0-peer4 11.27% 51.96MiB / 7.836GiB",
+  "s0-peer3 26.09% 61.66MiB / 7.836GiB",
+  "s0-peer2 6.02% 50.45MiB / 7.836GiB",
+  "s0-peer1 10.73% 63.54MiB / 7.836GiB",
+  "s1-peer9 5.11% 50.24MiB / 7.836GiB",
+  "s0-peer0 4.59% 61.38MiB / 7.836GiB",
+  "s1-peer8 1.13% 70.12MiB / 7.836GiB",
+  "s1-peer7 2.38% 56.96MiB / 7.836GiB",
+  "s1-peer6 2.24% 55.79MiB / 7.836GiB",
+  "s1-peer5 3.68% 66.94MiB / 7.836GiB",
+  "s1-peer4 2.40% 63.04MiB / 7.836GiB",
+  "s1-peer3 2.72% 64.66MiB / 7.836GiB",
+  "s1-peer2 2.01% 67.82MiB / 7.836GiB",
+  "s1-peer1 1.31% 62.64MiB / 7.836GiB",
+  "s1-peer0 1.65% 61.13MiB / 7.836GiB",
+  "s3-peer2 0.35% 23.55MiB / 7.836GiB"
+ ],
+ "loadavg_mid": [
+  7.619140625,
+  6.02490234375,
+  5.00634765625
+ ]
+}

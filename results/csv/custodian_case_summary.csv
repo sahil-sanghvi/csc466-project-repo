@@ -1,0 +1,16 @@
+churn_on,series,case,n,delay_p50_s,delay_p90_s,within_10s
+30.0,P2P k=1,sender away,23,4.658,7.405600000000001,0.9130434782608695
+30.0,P2P k=1,sender present,191,2.302,6.671,1.0
+30.0,P2P k=3,sender away,24,1.2,2.8308,0.9583333333333334
+30.0,P2P k=3,sender present,195,1.267,2.9463999999999997,1.0
+30.0,P2P k=8,sender away,20,0.9255,3.8989000000000016,1.0
+30.0,P2P k=8,sender present,198,1.149,5.4971000000000005,1.0
+30.0,baseline,sender away,23,1.247,1.9536000000000002,1.0
+30.0,baseline,sender present,195,1.225,2.1431999999999998,1.0
+30.0,outbox only (k=0),sender away,22,8.3225,28.15580000000002,0.5454545454545454
+30.0,outbox only (k=0),sender present,196,1.881,5.701,1.0
+120.0,P2P k=1,sender present,65,1.038,3.6071999999999997,1.0
+120.0,P2P k=3,sender present,65,1.773,4.9302,1.0
+120.0,P2P k=8,sender present,65,2.444,5.8826,1.0
+120.0,baseline,sender present,63,0.405,0.6587999999999999,1.0
+120.0,outbox only (k=0),sender present,65,2.934,6.1626,1.0

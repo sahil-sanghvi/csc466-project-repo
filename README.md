@@ -57,6 +57,32 @@ own persistent outbox (k = 0, "outbox only", stops here) and stores copies on th
 recipient's. Every holder retries every 2 s and as soon as the recipient connects. The recipient
 dedupes by message id. Custodians see only ciphertext plus from, to and id.
 
+## Try it yourself (about 5 minutes)
+
+Needs only Docker and Python 3. On Windows, use Docker Desktop with WSL 2 and run everything
+from an Ubuntu (WSL) terminal. Clone the repo inside WSL (for example in `~/`), not on `C:`.
+
+```bash
+git clone https://github.com/sahil-sanghvi/csc466-project-repo && cd csc466-project-repo
+docker build -t csc466-node:latest -f testbed/Dockerfile.hub .
+
+# 5 peers, about 50 s: send messages and location updates, then summarise
+python3 testbed/run.py --exp demo --system p2p --n 5 --warmup 10 --measure 20 --drain 10 --out /tmp/demo
+python3 testbed/summary.py /tmp/demo/demo/p2p_k3_loss0_T2/seed1
+
+# same, with peers going offline and back (mean online time 15 s)
+python3 testbed/run.py --exp demo --system p2p --n 5 --warmup 10 --measure 20 --drain 10 --churn-on 15 --out /tmp/demo
+python3 testbed/summary.py /tmp/demo/demo/p2p_k3_loss0_T2_churn15/seed1
+
+# the client-server baseline, with its server down for 15 s
+python3 testbed/run.py --exp demo --system baseline --n 5 --warmup 10 --measure 20 --drain 10 --central-fault 15 --out /tmp/demo
+```
+
+`run.py` prints the run folder when it finishes; pass that folder to `summary.py`. The raw
+per-node logs are JSON lines in `<run folder>/logs/`. Other options: `python3 testbed/run.py --help`.
+`summary.py` also works on the committed runs, for example
+`python3 testbed/summary.py results/raw/E5/baseline_loss0_T2_central30/seed1`.
+
 ## Running the testbed
 
 Requirements: Docker, Node 22, Python 3 with pandas and matplotlib.

@@ -1,0 +1,15 @@
+# Same image as testbed/Dockerfile, built from the official Node image on Docker Hub.
+# Use this on any machine that can reach Docker Hub (Docker Desktop, Codespaces, a Linux VM).
+#   docker build -t csc466-node:latest -f testbed/Dockerfile.hub .
+FROM node:22-slim
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends iproute2 iptables \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY p2p/ /app/p2p/
+COPY baseline/ /app/baseline/
+# Install dependencies inside the image, so the host needs only Docker.
+RUN cd /app/p2p && npm ci --omit=dev && cd /app/baseline && npm ci --omit=dev
+COPY testbed/entrypoint.sh /app/entrypoint.sh
+RUN chmod +x /app/entrypoint.sh
+ENTRYPOINT ["/app/entrypoint.sh"]

@@ -24,7 +24,7 @@ import { lpStream } from '@libp2p/utils'
 import { multiaddr } from '@multiformats/multiaddr'
 
 import { config, peerNames } from './common/config.js'
-import { log, startNetStats } from './common/log.js'
+import { log, startNetStats, listeners } from './common/log.js'
 import { boxKeyPair, groupKey, sealFor, openFrom, sealGroup, openGroup, rotatingId, sha256 } from './common/crypto.js'
 import { sendSchedule, runSchedule, msgId, positionAt, prng } from './common/workload.js'
 
@@ -112,7 +112,7 @@ await node.handle(CHAT, async (stream, connection) => {
         log('dup', { id: env.id, from: env.from, via })
       } else {
         seen.add(env.id)
-        log('deliver', { id: env.id, from: env.from, sent_at: env.sent_at, latency_ms: Date.now() - env.sent_at, via, retry: frame.retry, bytes: raw.byteLength })
+        log('deliver', { id: env.id, from: env.from, sent_at: env.sent_at, latency_ms: Date.now() - env.sent_at, via, retry: frame.retry, bytes: raw.byteLength, ...(config.demo ? { text } : {}) })
       }
     } else if (frame.type === 'store') {
       // Someone asks me to hold a message for an offline recipient. I cannot
@@ -121,7 +121,7 @@ await node.handle(CHAT, async (stream, connection) => {
         held.set(env.id, { env, role: 'custodian' })
         saveStore()
       }
-      log('custody', { id: env.id, from: env.from, to: env.to, bytes: raw.byteLength })
+      log('custody', { id: env.id, from: env.from, to: env.to, bytes: raw.byteLength, sealed_preview: String(env.sealed?.ct ?? "").slice(0, 24) })
     }
     await lp.write(enc({ ok: true }))
     await stream.close()
@@ -144,9 +144,9 @@ function custodianRanking (to) {
   return peerNames().filter((n) => n !== to && n !== config.name).sort((a, b) => dist(a).localeCompare(dist(b)))
 }
 
-async function sendMessage ({ to, seq }) {
+async function sendMessage ({ to, seq, text }) {
   const id = msgId(config.name, seq)
-  const sealed = sealFor(`hello ${to}, this is ${config.name} #${seq}`, contacts[to].boxPub, myBox.secretKey)
+  const sealed = sealFor(text ?? `hello ${to}, this is ${config.name} #${seq}`, contacts[to].boxPub, myBox.secretKey)
   const env = { id, from: config.name, to, sent_at: Date.now(), sealed }
   log('send', { id, to, payload_bytes: JSON.stringify(env).length })
   try {
@@ -178,6 +178,7 @@ async function sendMessage ({ to, seq }) {
 // ---------- retry loop: outbox + custodian copies ----------
 const inFlight = new Set() // recipients with a delivery attempt in progress
 async function flush (onlyTo = null) {
+  if (node.status !== 'started') return
   const byRecipient = new Map()
   for (const [id, h] of held) {
     if (onlyTo && h.env.to !== onlyTo) continue
@@ -241,7 +242,8 @@ async function publishLocation () {
 // peer (peer0) plus random contacts.
 const rand = prng(config.seed * 31 + config.index + Date.now())
 async function keepConnected () {
-  const want = ['peer0', ...peerNames().filter((n) => n !== config.name).sort(() => rand() - 0.5).slice(0, 3)]
+  if (node.status !== 'started') return // offline (demo switch)
+  const want = [peerNames()[0], ...peerNames().filter((n) => n !== config.name).sort(() => rand() - 0.5).slice(0, 3)]
   for (const name of want) {
     if (name === config.name) continue
     if (node.getConnections(contacts[name].peerId).length > 0) continue
@@ -260,7 +262,34 @@ setTimeout(() => {
   publishLocation()
   setInterval(publishLocation, config.locIntervalMs)
 }, Math.floor(rand() * config.locIntervalMs)) // random phase so peers do not publish in lockstep
-runSchedule(sendSchedule(), sendMessage)
+if (config.demo) {
+  // Interactive demo: messages come from the chat UI, and the UI can take
+  // this node off the network (libp2p stopped) and back.
+  const { startDemoServer } = await import('./demo/server.js')
+  let demoSeq = 0
+  let online = true
+  startDemoServer({
+    listeners,
+    send: (to, text) => sendMessage({ to, seq: `${Date.now()}-${demoSeq++}`, text }),
+    isOnline: () => online,
+    setOnline: async (want) => {
+      if (want === online) return
+      if (want) {
+        await node.start()
+        online = true
+        log('status', { online: true })
+        await keepConnected()
+        flush()
+      } else {
+        online = false
+        log('status', { online: false })
+        await node.stop()
+      }
+    }
+  })
+} else {
+  runSchedule(sendSchedule(), sendMessage)
+}
 
 async function shutdown (sig) {
   log('stop', { sig, held: held.size })

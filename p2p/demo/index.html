@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P2P chat demo</title>
+<style>
+  :root {
+    --bg: #0f1115; --panel: #161a21; --line: #262c36; --text: #e6e8eb; --dim: #8b93a1;
+    --me: #5aa9ff; --ok: #3ecf8e; --warn: #f5a524; --bad: #f06363; --held: #c59bff;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 14px/1.45 var(--mono); }
+  .app { display: grid; grid-template-columns: minmax(320px, 400px) 1fr; height: 100vh; }
+  .chat { display: flex; flex-direction: column; border-right: 1px solid var(--line); background: var(--panel); min-height: 0; }
+  header { padding: 14px 16px; border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 10px; }
+  header h1 { font-size: 16px; margin: 0; flex: 1; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--ok); display: inline-block; }
+  .dot.off { background: var(--bad); }
+  button { font: inherit; color: var(--text); background: #222833; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+  button:hover { border-color: var(--dim); }
+  button.primary { background: var(--me); border-color: var(--me); color: #071222; font-weight: 600; }
+  .contacts { display: flex; gap: 6px; padding: 10px 16px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .contacts button.active { border-color: var(--me); color: var(--me); }
+  .msgs { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+  .bubble { max-width: 85%; padding: 8px 11px; border-radius: 10px; background: #222833; align-self: flex-start; }
+  .bubble.mine { align-self: flex-end; background: #17304f; }
+  .bubble .meta { font-size: 11.5px; color: var(--dim); margin-top: 4px; }
+  .bubble .meta.ok { color: var(--ok); } .bubble .meta.held { color: var(--held); } .bubble .meta.bad { color: var(--warn); }
+  .empty { color: var(--dim); text-align: center; margin-top: 40px; }
+  form { display: flex; gap: 8px; padding: 12px 16px; border-top: 1px solid var(--line); }
+  input { flex: 1; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
+  .net { display: grid; grid-template-rows: 1fr 210px; min-height: 0; }
+  .stage { position: relative; min-height: 0; }
+  svg { width: 100%; height: 100%; display: block; }
+  .legend { position: absolute; top: 12px; left: 16px; color: var(--dim); font-size: 12px; }
+  .legend span { margin-right: 14px; } .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+  .hint { position: absolute; bottom: 10px; left: 16px; color: var(--dim); font-size: 12px; }
+  .feed { border-top: 1px solid var(--line); overflow-y: auto; padding: 8px 16px; font-size: 12.5px; background: var(--panel); }
+  .feed div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .feed .t { color: var(--dim); margin-right: 8px; }
+  .feed .ok { color: var(--ok); } .feed .bad { color: var(--warn); } .feed .held { color: var(--held); } .feed .st { color: var(--me); }
+  .node-label { fill: var(--text); font: 13px var(--mono); text-anchor: middle; pointer-events: none; }
+  .node-sub { fill: var(--dim); font: 11px var(--mono); text-anchor: middle; pointer-events: none; }
+  .node { cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="app">
+  <section class="chat">
+    <header>
+      <span id="myDot" class="dot"></span>
+      <h1 id="title">connecting…</h1>
+      <button id="toggle">Go offline</button>
+    </header>
+    <div class="contacts" id="contacts"></div>
+    <div class="msgs" id="msgs"><div class="empty">Pick a contact and send a message.</div></div>
+    <form id="form">
+      <input id="text" autocomplete="off" placeholder="Message" maxlength="500">
+      <button class="primary" type="submit">Send</button>
+    </form>
+  </section>
+  <section class="net">
+    <div class="stage">
+      <div class="legend">
+        <span><i style="background:var(--ok)"></i>direct delivery</span>
+        <span><i style="background:var(--bad)"></i>recipient unreachable</span>
+        <span><i style="background:var(--held)"></i>stored on a custodian</span>
+        <span><i style="background:var(--warn)"></i>custodian forwards</span>
+      </div>
+      <svg id="svg" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="hint">Click a node to take it offline or bring it back. Custodians hold sealed copies they cannot read.</div>
+    </div>
+    <div class="feed" id="feed"></div>
+  </section>
+</div>
+<script>
+const $ = (id) => document.getElementById(id)
+const NS = 'http://www.w3.org/2000/svg'
+const svg = $('svg')
+let me = null, peers = [], active = null
+const online = {}      // name -> bool
+const heldAt = {}      // name -> Set of message ids held as custodian
+const msgs = {}        // id -> { from, to, text, status, cls }
+const seen = new Set() // event keys already handled (backlog replays)
+const pos = {}
+
+function el (tag, attrs, parent) {
+  const e = document.createElementNS(NS, tag)
+  for (const k in attrs) e.setAttribute(k, attrs[k])
+  if (parent) parent.appendChild(e)
+  return e
+}
+const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim()
+const short = (n) => n.charAt(0).toUpperCase() + n.slice(1)
+const clock = (t) => new Date(t).toLocaleTimeString([], { hour12: false })
+const dur = (ms) => ms < 1000 ? `${Math.round(ms)} ms` : `${(ms / 1000).toFixed(1)} s`
+
+// ---------- layout ----------
+function layout () {
+  const cx = 400, cy = 290, r = 195
+  peers.forEach((p, i) => {
+    const a = -Math.PI / 2 + (2 * Math.PI * i) / peers.length
+    pos[p.name] = { x: cx + r * Math.cos(a), y: cy + r * Math.sin(a) }
+  })
+}
+
+// Two layers: the graph (redrawn on every change) and the moving packets on top (never cleared).
+let graphLayer, packetLayer
+function drawGraph () {
+  if (!graphLayer) { graphLayer = el('g', {}, svg); packetLayer = el('g', {}, svg) }
+  graphLayer.innerHTML = ''
+  const links = el('g', {}, graphLayer)
+  for (let i = 0; i < peers.length; i++) {
+    for (let j = i + 1; j < peers.length; j++) {
+      const a = pos[peers[i].name], b = pos[peers[j].name]
+      el('line', { x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke: css('--line'), 'stroke-width': 1.2 }, links)
+    }
+  }
+  for (const p of peers) {
+    const { x, y } = pos[p.name]
+    const g = el('g', { class: 'node', id: `n-${p.name}` }, graphLayer)
+    const isMe = p.name === me
+    const up = online[p.name] !== false
+    el('circle', { cx: x, cy: y, r: 34, fill: up ? '#1b222d' : '#2a1719', stroke: up ? (isMe ? css('--me') : css('--dim')) : css('--bad'), 'stroke-width': isMe ? 3 : 1.5 }, g)
+    el('text', { x, y: y + 4, class: 'node-label' }, g).textContent = short(p.name)
+    el('text', { x, y: y + 54, class: 'node-sub' }, g).textContent = up ? (isMe ? 'you' : 'online') : 'offline'
+    const n = heldAt[p.name]?.size || 0
+    if (n) {
+      el('rect', { x: x + 18, y: y - 44, width: 38, height: 22, rx: 5, fill: css('--held') }, g)
+      el('text', { x: x + 37, y: y - 29, class: 'node-label', style: 'fill:#1a1030;font-weight:700' }, g).textContent = `🔒${n}`
+    }
+    g.addEventListener('click', () => setOnline(p.name, !up))
+  }
+}
+
+// A dot moving from a to b. stopAt < 1 makes it stop short (failed delivery).
+function packet (a, b, color, stopAt = 1) {
+  if (!pos[a] || !pos[b]) return
+  const c = el('circle', { r: 9, fill: color, cx: pos[a].x, cy: pos[a].y, stroke: '#0f1115', 'stroke-width': 2 }, packetLayer)
+  const t0 = performance.now(), dur = 1400
+  function step (now) {
+    const k = Math.min(1, (now - t0) / dur) * stopAt
+    c.setAttribute('cx', pos[a].x + (pos[b].x - pos[a].x) * k)
+    c.setAttribute('cy', pos[a].y + (pos[b].y - pos[a].y) * k)
+    if ((now - t0) < dur) return requestAnimationFrame(step)
+    c.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 500 }).onfinish = () => c.remove()
+  }
+  requestAnimationFrame(step)
+}
+
+// ---------- feed and chat ----------
+// Events from different peers can arrive out of order (e.g. backlog replay), so keep them sorted by time.
+const feedItems = []
+function feed (t, text, cls = '') {
+  feedItems.push({ t, text, cls })
+  feedItems.sort((a, b) => b.t - a.t)
+  if (feedItems.length > 150) feedItems.pop()
+  const box = $('feed')
+  box.innerHTML = ''
+  for (const f of feedItems) {
+    const d = document.createElement('div')
+    d.innerHTML = `<span class="t">${clock(f.t)}</span><span class="${f.cls}"></span>`
+    d.lastChild.textContent = f.text
+    box.appendChild(d)
+  }
+}
+
+function renderContacts () {
+  const box = $('contacts')
+  box.innerHTML = ''
+  for (const p of peers) {
+    if (p.name === me) continue
+    const b = document.createElement('button')
+    b.textContent = short(p.name) + (online[p.name] === false ? ' (offline)' : '')
+    if (p.name === active) b.classList.add('active')
+    b.onclick = () => { active = p.name; renderContacts(); renderMsgs() }
+    box.appendChild(b)
+  }
+}
+
+function renderMsgs () {
+  const box = $('msgs')
+  const list = Object.values(msgs).filter((m) => active && ((m.from === me && m.to === active) || (m.to === me && m.from === active)))
+  box.innerHTML = list.length ? '' : '<div class="empty">No messages yet.</div>'
+  for (const m of list.sort((a, b) => a.t - b.t)) {
+    const d = document.createElement('div')
+    d.className = 'bubble' + (m.from === me ? ' mine' : '')
+    d.innerHTML = '<div class="body"></div><div class="meta"></div>'
+    d.querySelector('.body').textContent = m.text ?? '🔒 encrypted message'
+    const meta = d.querySelector('.meta')
+    meta.textContent = m.status
+    if (m.cls) meta.classList.add(m.cls)
+    box.appendChild(d)
+  }
+  box.scrollTop = box.scrollHeight
+}
+
+function setMsg (id, patch) {
+  msgs[id] = Object.assign(msgs[id] || {}, patch)
+  renderMsgs()
+}
+
+// ---------- events from every peer ----------
+function handle (e) {
+  const key = `${e.node}|${e.t}|${e.ev}|${e.id || ''}|${e.custodian || ''}`
+  if (seen.has(key)) return
+  seen.add(key)
+  const who = short(e.node)
+  switch (e.ev) {
+    case 'hello':
+      setStatus(e.node, e.online)
+      break
+    case 'status':
+      setStatus(e.node, e.online)
+      feed(e.t, `${who} went ${e.online ? 'online' : 'offline'}`, 'st')
+      break
+    case 'send':
+      if (e.node === me && !(e.id in pending) && typed.length) pending[e.id] = typed.shift()
+      if (e.node === me) setMsg(e.id, { from: me, to: e.to, t: e.t, text: pending[e.id] ?? msgs[e.id]?.text, status: 'sending…' })
+      feed(e.t, `${who} sends ${e.id.split('-').pop()} to ${short(e.to)} (end-to-end encrypted)`)
+      break
+    case 'send_ok':
+      packet(e.node, e.to, css('--ok'))
+      if (e.node === me) setMsg(e.id, { status: `✓ delivered directly in ${dur(e.rtt_ms)}`, cls: 'ok' })
+      feed(e.t, `${short(e.to)} acknowledged directly (${dur(e.rtt_ms)})`, 'ok')
+      break
+    case 'direct_fail':
+      packet(e.node, e.to, css('--bad'), 0.55)
+      if (e.node === me) setMsg(e.id, { status: `${short(e.to)} unreachable, storing on custodians…`, cls: 'bad' })
+      feed(e.t, `${who} cannot reach ${short(e.to)}: keeps it in its outbox`, 'bad')
+      break
+    case 'store_ok':
+      packet(e.node, e.custodian, css('--held'))
+      break
+    case 'custody':
+      ;(heldAt[e.node] ||= new Set()).add(e.id)
+      drawGraph()
+      feed(e.t, `${who} holds a sealed copy for ${short(e.to)}: ${e.sealed_preview}… (cannot read it)`, 'held')
+      break
+    case 'stored':
+      if (e.node === me) setMsg(e.id, { status: `🔒 held by ${e.copies} custodian${e.copies === 1 ? '' : 's'} + my outbox, waiting for ${short(e.to)}`, cls: 'held' })
+      break
+    case 'forward':
+      packet(e.node, e.to, e.role === 'custodian' ? css('--warn') : css('--ok'))
+      if (e.role === 'custodian') { heldAt[e.node]?.delete(e.id); drawGraph() }
+      feed(e.t, `${who} ${e.role === 'custodian' ? 'forwards its copy' : 'retries from its outbox'} to ${short(e.to)} after ${dur(e.held_ms)}`, e.role === 'custodian' ? 'bad' : 'ok')
+      break
+    case 'deliver': {
+      const via = e.via === 'direct' ? 'directly' : `via ${short(e.via)}`
+      if (e.node === me) setMsg(e.id, { from: e.from, to: me, t: e.sent_at, text: e.text, status: `${via} · ${dur(e.latency_ms)} after sending` })
+      if (e.from === me) setMsg(e.id, { status: `✓ delivered ${via} after ${dur(e.latency_ms)}`, cls: 'ok' })
+      feed(e.t, `${who} received ${short(e.from)}'s message ${via}`, 'ok')
+      break
+    }
+    case 'dup':
+      feed(e.t, `${who} dropped a duplicate (${e.via === 'direct' ? `${short(e.from)}'s outbox retry` : `${short(e.via)}'s copy`})`)
+      break
+  }
+}
+
+function setStatus (name, up) {
+  if (online[name] === up) return
+  online[name] = up
+  if (name === me) {
+    $('myDot').classList.toggle('off', !up)
+    $('toggle').textContent = up ? 'Go offline' : 'Come back online'
+  }
+  drawGraph()
+  renderContacts()
+}
+
+function connect (p) {
+  if (!p.url) return
+  const es = new EventSource(`${p.url}/events`)
+  es.onmessage = (m) => handle(JSON.parse(m.data))
+  es.onerror = () => setStatus(p.name, false) // container stopped or unreachable
+}
+
+// ---------- actions ----------
+const pending = {} // message id -> text I typed
+const typed = []   // texts sent but not yet matched to an id
+async function setOnline (name, up) {
+  const p = peers.find((x) => x.name === name)
+  if (!p?.url) return
+  await fetch(`${p.url}/online`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ online: up }) }).catch(() => {})
+}
+
+$('toggle').onclick = () => setOnline(me, online[me] === false)
+$('form').onsubmit = async (ev) => {
+  ev.preventDefault()
+  const text = $('text').value.trim()
+  if (!text || !active) return
+  $('text').value = ''
+  // The send event carries no plaintext (only ciphertext leaves this node),
+  // so keep the typed text and attach it to my next 'send' event.
+  typed.push(text)
+  const r = await fetch('/send', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ to: active, text }) })
+  if (!r.ok) { typed.pop(); feed(Date.now(), `send failed: ${await r.text()}`, 'bad') }
+}
+
+async function main () {
+  const cfg = await (await fetch('/config')).json()
+  me = cfg.me
+  peers = cfg.peers
+  document.title = `${short(me)} · P2P chat demo`
+  $('title').textContent = short(me)
+  for (const p of peers) online[p.name] = true
+  active = peers.find((p) => p.name !== me)?.name
+  layout(); drawGraph(); renderContacts(); renderMsgs()
+  peers.forEach(connect)
+}
+main()
+</script>
+</body>
+</html>

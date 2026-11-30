@@ -1,0 +1,63 @@
+# Interactive demo: five peers with a chat UI each.
+#   docker build -t csc466-node:latest -f testbed/Dockerfile.hub .
+#   docker compose -f testbed/docker-compose.demo.yml up
+# Then open http://localhost:8081 (Alice) and http://localhost:8082 (Bob) side by side.
+# Carol, Dave and Erin are at 8083 to 8085. Stop with Ctrl+C, clean up with "down".
+x-peer: &peer
+  image: csc466-node:latest
+  environment: &env
+    ROLE: peer
+    DEMO: "1"
+    NAMES: alice,bob,carol,dave,erin
+    N: "5"
+    K: "2"
+    LOC_INTERVAL_MS: "5000"
+    LOG_DIR: /tmp/logs
+    DATA_DIR: /tmp/data
+    DEMO_PEERS: alice=http://localhost:8081,bob=http://localhost:8082,carol=http://localhost:8083,dave=http://localhost:8084,erin=http://localhost:8085
+services:
+  alice:
+    <<: *peer
+    hostname: alice
+    environment:
+      <<: *env
+      NAME: alice
+      INDEX: "0"
+    ports:
+      - "8081:8080"
+  bob:
+    <<: *peer
+    hostname: bob
+    environment:
+      <<: *env
+      NAME: bob
+      INDEX: "1"
+    ports:
+      - "8082:8080"
+  carol:
+    <<: *peer
+    hostname: carol
+    environment:
+      <<: *env
+      NAME: carol
+      INDEX: "2"
+    ports:
+      - "8083:8080"
+  dave:
+    <<: *peer
+    hostname: dave
+    environment:
+      <<: *env
+      NAME: dave
+      INDEX: "3"
+    ports:
+      - "8084:8080"
+  erin:
+    <<: *peer
+    hostname: erin
+    environment:
+      <<: *env
+      NAME: erin
+      INDEX: "4"
+    ports:
+      - "8085:8080"

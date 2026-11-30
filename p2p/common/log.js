@@ -8,9 +8,13 @@ import { config } from './config.js'
 fs.mkdirSync(config.logDir, { recursive: true })
 const file = path.join(config.logDir, `${config.name}.jsonl`)
 
+// Functions called with every event (the demo UI streams them to the browser).
+export const listeners = new Set()
+
 export function log (ev, fields = {}) {
-  const line = JSON.stringify({ t: Date.now(), node: config.name, ev, ...fields })
-  fs.appendFileSync(file, line + '\n')
+  const entry = { t: Date.now(), node: config.name, ev, ...fields }
+  fs.appendFileSync(file, JSON.stringify(entry) + '\n')
+  for (const fn of listeners) fn(entry)
 }
 
 // Bytes on the wire: read the container's interface counters. This includes

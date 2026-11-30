@@ -57,6 +57,35 @@ own persistent outbox (k = 0, "outbox only", stops here) and stores copies on th
 recipient's. Every holder retries every 2 s and as soon as the recipient connects. The recipient
 dedupes by message id. Custodians see only ciphertext plus from, to and id.
 
+## Live chat demo
+
+Five peers (Alice, Bob, Carol, Dave, Erin) each run in their own container with a chat page.
+The right half of every page shows the network and animates each message: green for direct
+delivery, red when the recipient is unreachable, purple for sealed copies stored on custodians,
+orange when a custodian forwards its copy. Custodians only ever see ciphertext.
+
+```bash
+docker build -t csc466-node:latest -f testbed/Dockerfile.hub .
+docker compose -f testbed/docker-compose.demo.yml up
+```
+
+Open http://localhost:8081 (Alice) and http://localhost:8082 (Bob) side by side.
+
+A demo script that shows every path:
+
+1. Alice sends Bob a message: delivered directly (green).
+2. On Bob's page, click **Go offline**. Alice sends again: the direct attempt fails (red), and
+   sealed copies go to two custodians (purple, lock badges on their nodes).
+3. On Alice's page, click **Go offline**, so only the custodians can deliver.
+4. On Bob's page, click **Come back online**: a custodian forwards its copy (orange) and the
+   message appears on Bob's page "via Carol" (or whichever custodian is first). Extra copies
+   are dropped as duplicates.
+
+Clicking any node in the network view also takes that peer offline or back. Stop the demo with
+Ctrl+C and clean up with `docker compose -f testbed/docker-compose.demo.yml down`.
+
+![Demo: Bob is offline, so Alice's message goes to two custodians](p2p/demo/screenshot.png)
+
 ## Try it yourself (about 5 minutes)
 
 Needs only Docker and Python 3. On Windows, use Docker Desktop with WSL 2 and run everything

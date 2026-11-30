@@ -22,7 +22,13 @@ export const config = {
   logDir: env('LOG_DIR', './logs'),
   dataDir: env('DATA_DIR', './data'), // persistent store (survives container restart)
   server: env('SERVER', 'ws://server:8080'), // baseline only
-  group: env('GROUP', 'friends') // location sharing group name
+  group: env('GROUP', 'friends'), // location sharing group name
+  demo: env('DEMO', '0') === '1', // interactive demo: chat UI instead of the scripted workload
+  demoPort: num('DEMO_PORT', 8080),
+  demoPeers: env('DEMO_PEERS', '') // name=url,name=url: where the browser reaches each peer's UI
 }
 
-export const peerNames = () => Array.from({ length: config.n }, (_, i) => `peer${i}`)
+// Node names: peer0..peerN-1 in experiments, or a NAMES list (alice,bob,...) in the demo.
+export const peerNames = () => process.env.NAMES
+  ? process.env.NAMES.split(',').map((s) => s.trim()).filter(Boolean)
+  : Array.from({ length: config.n }, (_, i) => `peer${i}`)

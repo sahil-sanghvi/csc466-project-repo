@@ -218,7 +218,7 @@ pubsub.addEventListener('message', (evt) => {
   const outer = dec(evt.detail.data)
   const inner = openGroup(outer.sealed, gKey)
   if (!inner || inner.name === config.name) return
-  log('loc_recv', { from: inner.name, rid: outer.rid, seq: inner.seq, ts: inner.ts, staleness_ms: tr - inner.ts, bytes: evt.detail.data.length })
+  log('loc_recv', { from: inner.name, rid: outer.rid, seq: inner.seq, ts: inner.ts, staleness_ms: tr - inner.ts, bytes: evt.detail.data.length, ...(config.demo ? { lat: inner.lat, lon: inner.lon } : {}) })
 })
 
 let locSeq = 0
@@ -234,7 +234,7 @@ async function publishLocation () {
   } catch (err) {
     log('loc_pub_error', { err: String(err.message || err).slice(0, 80) })
   }
-  log('loc_pub', { seq: locSeq++, ts, rid, bytes: data.length, mesh_peers: peers })
+  log('loc_pub', { seq: locSeq++, ts, rid, bytes: data.length, mesh_peers: peers, ...(config.demo ? pos : {}) })
 }
 
 // ---------- connectivity upkeep ----------

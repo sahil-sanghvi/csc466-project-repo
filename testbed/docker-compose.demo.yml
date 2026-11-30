@@ -11,7 +11,7 @@ x-peer: &peer
     NAMES: alice,bob,carol,dave,erin
     N: "5"
     K: "2"
-    LOC_INTERVAL_MS: "5000"
+    LOC_INTERVAL_MS: "2000"
     LOG_DIR: /tmp/logs
     DATA_DIR: /tmp/data
     DEMO_PEERS: alice=http://localhost:8081,bob=http://localhost:8082,carol=http://localhost:8083,dave=http://localhost:8084,erin=http://localhost:8085

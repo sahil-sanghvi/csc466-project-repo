@@ -13,7 +13,8 @@ import { config, peerNames } from '../common/config.js'
 const here = path.dirname(fileURLToPath(import.meta.url))
 // Events the page draws. Location and traffic counters are left out to keep it readable.
 const SHOWN = new Set(['start', 'status', 'send', 'send_ok', 'direct_fail', 'store_ok', 'store_fail', 'stored',
-  'custody', 'forward', 'deliver', 'dup', 'conns'])
+  'custody', 'forward', 'deliver', 'dup', 'conns', 'loc_pub', 'loc_recv'])
+const LIVE_ONLY = new Set(['loc_pub', 'loc_recv']) // frequent; streamed live but not kept in the backlog
 
 function peerUrls () {
   const map = Object.fromEntries(config.demoPeers.split(',').filter(Boolean).map((kv) => kv.split('=')))
@@ -33,8 +34,10 @@ export function startDemoServer ({ listeners, send, isOnline, setOnline }) {
   const clients = new Set()
   listeners.add((entry) => {
     if (!SHOWN.has(entry.ev)) return
-    backlog.push(entry)
-    if (backlog.length > 200) backlog.shift()
+    if (!LIVE_ONLY.has(entry.ev)) {
+      backlog.push(entry)
+      if (backlog.length > 200) backlog.shift()
+    }
     for (const res of clients) res.write(`data: ${JSON.stringify(entry)}\n\n`)
   })
 

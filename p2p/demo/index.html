@@ -23,6 +23,12 @@
   button.primary { background: var(--me); border-color: var(--me); color: #071222; font-weight: 600; }
   .contacts { display: flex; gap: 6px; padding: 10px 16px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
   .contacts button.active { border-color: var(--me); color: var(--me); }
+  .mapbox { border-bottom: 1px solid var(--line); padding: 10px 16px 8px; }
+  .mapbox h2 { font-size: 12px; font-weight: 600; color: var(--dim); margin: 0 0 6px; letter-spacing: .04em; text-transform: uppercase; }
+  #map { width: 100%; height: 190px; display: block; background: #10151c; border: 1px solid var(--line); border-radius: 8px; }
+  #map .who { fill: var(--text); font: 11px var(--mono); }
+  #map .age { fill: var(--dim); font: 10px var(--mono); }
+  .rids { font-size: 11px; color: var(--dim); margin-top: 6px; min-height: 30px; }
   .msgs { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; min-height: 0; }
   .bubble { max-width: 85%; padding: 8px 11px; border-radius: 10px; background: #222833; align-self: flex-start; }
   .bubble.mine { align-self: flex-end; background: #17304f; }
@@ -34,6 +40,7 @@
   .net { display: grid; grid-template-rows: 1fr 210px; min-height: 0; }
   .stage { position: relative; min-height: 0; }
   svg { width: 100%; height: 100%; display: block; }
+  #svg { padding: 44px 0 30px; box-sizing: border-box; }
   .legend { position: absolute; top: 12px; left: 16px; color: var(--dim); font-size: 12px; }
   .legend span { margin-right: 14px; } .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
   .hint { position: absolute; bottom: 10px; left: 16px; color: var(--dim); font-size: 12px; }
@@ -55,6 +62,11 @@
       <button id="toggle">Go offline</button>
     </header>
     <div class="contacts" id="contacts"></div>
+    <div class="mapbox">
+      <h2>Friends' locations (GossipSub, encrypted)</h2>
+      <svg id="map" viewBox="0 0 360 190"></svg>
+      <div class="rids" id="rids"></div>
+    </div>
     <div class="msgs" id="msgs"><div class="empty">Pick a contact and send a message.</div></div>
     <form id="form">
       <input id="text" autocomplete="off" placeholder="Message" maxlength="500">
@@ -69,7 +81,7 @@
         <span><i style="background:var(--held)"></i>stored on a custodian</span>
         <span><i style="background:var(--warn)"></i>custodian forwards</span>
       </div>
-      <svg id="svg" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid meet"></svg>
+      <svg id="svg" viewBox="170 40 460 530" preserveAspectRatio="xMidYMid meet"></svg>
       <div class="hint">Click a node to take it offline or bring it back. Custodians hold sealed copies they cannot read.</div>
     </div>
     <div class="feed" id="feed"></div>
@@ -150,6 +162,45 @@ function packet (a, b, color, stopAt = 1) {
   requestAnimationFrame(step)
 }
 
+// ---------- location map ----------
+// Positions come from encrypted GossipSub updates this node received (loc_recv) and its own (loc_pub).
+const loc = {} // name -> { lat, lon, ts, rid, trail: [[lat, lon]] }
+const COLORS = ['#5aa9ff', '#3ecf8e', '#c59bff', '#f5a524', '#f06363']
+const B = { lat0: 48.4114, lat1: 48.4454, lon0: -123.3876, lon1: -123.3436 } // downtown Victoria box
+const px = (lon) => 8 + (lon - B.lon0) / (B.lon1 - B.lon0) * 344
+const py = (lat) => 182 - (lat - B.lat0) / (B.lat1 - B.lat0) * 174
+function updateLoc (name, e) {
+  const l = loc[name] ||= { trail: [] }
+  Object.assign(l, { lat: e.lat, lon: e.lon, ts: e.ts, rid: e.rid })
+  l.trail.push([e.lat, e.lon])
+  if (l.trail.length > 12) l.trail.shift()
+}
+function drawMap () {
+  const m = $('map')
+  if (!m) return
+  m.innerHTML = ''
+  for (let i = 1; i < 6; i++) el('line', { x1: i * 60, y1: 0, x2: i * 60, y2: 190, stroke: '#1a212b' }, m)
+  for (let i = 1; i < 4; i++) el('line', { x1: 0, y1: i * 47, x2: 360, y2: i * 47, stroke: '#1a212b' }, m)
+  el('text', { x: 352, y: 184, class: 'age', 'text-anchor': 'end' }, m).textContent = 'downtown Victoria, BC'
+  const now = Date.now()
+  const rids = []
+  peers.forEach((p, i) => {
+    const l = loc[p.name]
+    if (!l || l.lat == null) return
+    const age = (now - l.ts) / 1000
+    const stale = age > 6
+    const color = stale ? '#4a5260' : COLORS[i % COLORS.length]
+    if (l.trail.length > 1) el('polyline', { points: l.trail.map(([a, b]) => `${px(b)},${py(a)}`).join(' '), fill: 'none', stroke: color, 'stroke-opacity': 0.45, 'stroke-width': 2 }, m)
+    const x = px(l.lon), y = py(l.lat)
+    el('circle', { cx: x, cy: y, r: p.name === me ? 7 : 6, fill: color, stroke: p.name === me ? '#fff' : '#0f1115', 'stroke-width': 2, 'stroke-dasharray': stale ? '3 2' : '' }, m)
+    el('text', { x: x + 10, y: y - 2, class: 'who' }, m).textContent = p.name === me ? 'you' : short(p.name)
+    el('text', { x: x + 10, y: y + 10, class: 'age' }, m).textContent = p.name === me ? '' : (stale ? `last seen ${age.toFixed(0)} s ago` : `${age.toFixed(1)} s ago`)
+    if (p.name !== me) rids.push(`${short(p.name)} ${l.rid?.slice(0, 8) ?? ''}`)
+  })
+  $('rids').textContent = rids.length ? `Rotating sender IDs (change every 60 s): ${rids.join(' · ')}` : 'Waiting for location updates…'
+}
+setInterval(drawMap, 500)
+
 // ---------- feed and chat ----------
 // Events from different peers can arrive out of order (e.g. backlog replay), so keep them sorted by time.
 const feedItems = []
@@ -204,11 +255,19 @@ function setMsg (id, patch) {
 
 // ---------- events from every peer ----------
 function handle (e) {
-  const key = `${e.node}|${e.t}|${e.ev}|${e.id || ''}|${e.custodian || ''}`
-  if (seen.has(key)) return
-  seen.add(key)
+  if (e.ev !== 'loc_pub' && e.ev !== 'loc_recv') { // location events are live only, never replayed
+    const key = `${e.node}|${e.t}|${e.ev}|${e.id || ''}|${e.custodian || ''}`
+    if (seen.has(key)) return
+    seen.add(key)
+  }
   const who = short(e.node)
   switch (e.ev) {
+    case 'loc_pub':
+      if (e.node === me && e.lat != null) updateLoc(me, e)
+      break
+    case 'loc_recv':
+      if (e.node === me && e.lat != null) updateLoc(e.from, e)
+      break
     case 'hello':
       setStatus(e.node, e.online)
       break
@@ -219,7 +278,7 @@ function handle (e) {
     case 'send':
       if (e.node === me && !(e.id in pending) && typed.length) pending[e.id] = typed.shift()
       if (e.node === me) setMsg(e.id, { from: me, to: e.to, t: e.t, text: pending[e.id] ?? msgs[e.id]?.text, status: 'sending…' })
-      feed(e.t, `${who} sends ${e.id.split('-').pop()} to ${short(e.to)} (end-to-end encrypted)`)
+      feed(e.t, `${who} sends a message to ${short(e.to)} (end-to-end encrypted)`)
       break
     case 'send_ok':
       packet(e.node, e.to, css('--ok'))
@@ -245,12 +304,13 @@ function handle (e) {
     case 'forward':
       packet(e.node, e.to, e.role === 'custodian' ? css('--warn') : css('--ok'))
       if (e.role === 'custodian') { heldAt[e.node]?.delete(e.id); drawGraph() }
+      if (e.node === me && e.role === 'sender') setMsg(e.id, { status: `✓ ${short(e.to)} has it (my outbox retry got through after ${dur(e.held_ms)})`, cls: 'ok' })
       feed(e.t, `${who} ${e.role === 'custodian' ? 'forwards its copy' : 'retries from its outbox'} to ${short(e.to)} after ${dur(e.held_ms)}`, e.role === 'custodian' ? 'bad' : 'ok')
       break
     case 'deliver': {
       const via = e.via === 'direct' ? 'directly' : `via ${short(e.via)}`
       if (e.node === me) setMsg(e.id, { from: e.from, to: me, t: e.sent_at, text: e.text, status: `${via} · ${dur(e.latency_ms)} after sending` })
-      if (e.from === me) setMsg(e.id, { status: `✓ delivered ${via} after ${dur(e.latency_ms)}`, cls: 'ok' })
+      // No update to the sender's bubble here: the sender's own node does not learn about a custodian delivery.
       feed(e.t, `${who} received ${short(e.from)}'s message ${via}`, 'ok')
       break
     }

@@ -63,6 +63,10 @@ Five peers (Alice, Bob, Carol, Dave, Erin) each run in their own container with 
 The right half of every page shows the network and animates each message: green for direct
 delivery, red when the recipient is unreachable, purple for sealed copies stored on custodians,
 orange when a custodian forwards its copy. Custodians only ever see ciphertext.
+The left panel also has a live map of friends' locations: every peer publishes its position
+(a simulated walk around downtown Victoria) every 2 s, encrypted with the group key over
+GossipSub, under a sender ID that rotates every 60 s. When a friend goes offline, their marker
+goes grey and shows when they were last seen.
 
 ```bash
 docker build -t csc466-node:latest -f testbed/Dockerfile.hub .
